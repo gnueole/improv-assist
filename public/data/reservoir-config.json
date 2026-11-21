@@ -909,607 +909,607 @@
   ],
   "emotions": [
     {
-      "text": "Gratitude infinie",
+      "text": "Fierté mal dissimulée",
       "category": "Positive"
     },
     {
-      "text": "Euphorie soudaine",
+      "text": "Enthousiasme débordant",
       "category": "Positive"
     },
     {
-      "text": "Émerveillement naïf",
+      "text": "Soulagement immense",
       "category": "Positive"
     },
     {
-      "text": "Compassion sincère",
+      "text": "Amour inconditionnel",
       "category": "Positive"
     },
     {
-      "text": "Confiance absolue",
+      "text": "Optimisme inébranlable",
       "category": "Positive"
     },
     {
-      "text": "Plaisir intense",
+      "text": "Tendresse infinie",
       "category": "Positive"
     },
     {
-      "text": "Extase collective",
+      "text": "Sérénité retrouvée",
       "category": "Positive"
     },
     {
-      "text": "Bienveillance naturelle",
+      "text": "Reconnaissance sincère",
       "category": "Positive"
     },
     {
-      "text": "Épanouissement total",
+      "text": "Bonheur paisible",
       "category": "Positive"
     },
     {
-      "text": "Altruisme spontané",
+      "text": "Admiration secrète",
       "category": "Positive"
     },
     {
-      "text": "Allégresse générale",
+      "text": "Élan d'espoir",
       "category": "Positive"
     },
     {
-      "text": "Exaltation communicative",
+      "text": "Jubilation collective",
       "category": "Positive"
     },
     {
-      "text": "Quiétude absolue",
+      "text": "Assurance inébranlable",
       "category": "Positive"
     },
     {
-      "text": "Satisfaction muette",
+      "text": "Dévouement discret",
       "category": "Positive"
     },
     {
-      "text": "Dévotion sincère",
+      "text": "Ferveur partagée",
       "category": "Positive"
     },
     {
-      "text": "Bien-être contagieux",
+      "text": "Éblouissement soudain",
       "category": "Positive"
     },
     {
-      "text": "Plaisir coupable",
+      "text": "Fierté secrète",
       "category": "Positive"
     },
     {
-      "text": "Haine viscérale",
+      "text": "Jalousie maladive",
       "category": "Négative"
     },
     {
-      "text": "Mépris souverain",
+      "text": "Honte dévorante",
       "category": "Négative"
     },
     {
-      "text": "Panique incontrôlable",
+      "text": "Amertume profonde",
       "category": "Négative"
     },
     {
-      "text": "Remords dévorants",
+      "text": "Frustration accumulée",
       "category": "Négative"
     },
     {
-      "text": "Rage folle",
+      "text": "Rancœur tenace",
       "category": "Négative"
     },
     {
-      "text": "Terreur soudaine",
+      "text": "Déception amère",
       "category": "Négative"
     },
     {
-      "text": "Solitude pesante",
+      "text": "Colère contenue",
       "category": "Négative"
     },
     {
-      "text": "Paranoïa aiguë",
+      "text": "Culpabilité écrasante",
       "category": "Négative"
     },
     {
-      "text": "Aversion totale",
+      "text": "Dégoût profond",
       "category": "Négative"
     },
     {
-      "text": "Anxiété paralysante",
+      "text": "Angoisse sourde",
       "category": "Négative"
     },
     {
-      "text": "Répulsion immédiate",
+      "text": "Exaspération maximale",
       "category": "Négative"
     },
     {
-      "text": "Détresse profonde",
+      "text": "Chagrin immense",
       "category": "Négative"
     },
     {
-      "text": "Désespoir absolu",
+      "text": "Tension nerveuse",
       "category": "Négative"
     },
     {
-      "text": "Ressentiment étouffé",
+      "text": "Jalousie sournoise",
       "category": "Négative"
     },
     {
-      "text": "Crainte irraisonnée",
+      "text": "Dédain glacial",
       "category": "Négative"
     },
     {
-      "text": "Abattement total",
+      "text": "Humiliation publique",
       "category": "Négative"
     },
     {
-      "text": "Nostalgie amère",
+      "text": "Peur de l'échec",
       "category": "Négative"
     },
     {
-      "text": "Envie féroce",
-      "category": "Négative"
-    },
-    {
-      "text": "Perplexité totale",
+      "text": "Curiosité piquée",
       "category": "Neutre"
     },
     {
-      "text": "Stupeur absolue",
+      "text": "Saisissement soudain",
       "category": "Neutre"
     },
     {
-      "text": "Stoïcisme glacial",
+      "text": "Indifférence feinte",
       "category": "Neutre"
     },
     {
-      "text": "Confusion mentale",
+      "text": "Attente fébrile",
       "category": "Neutre"
     },
     {
-      "text": "Détachement froid",
+      "text": "Réflexion intense",
       "category": "Neutre"
     },
     {
-      "text": "Prudence extrême",
+      "text": "Hésitation constante",
       "category": "Neutre"
     },
     {
-      "text": "Attention soutenue",
+      "text": "Scepticisme affiché",
       "category": "Neutre"
     },
     {
-      "text": "Mélancolie passive",
+      "text": "Surprise totale",
       "category": "Neutre"
     },
     {
-      "text": "Incompréhension totale",
+      "text": "Résignation tranquille",
       "category": "Neutre"
     },
     {
-      "text": "Vigilance constante",
+      "text": "Intérêt soudain",
       "category": "Neutre"
     },
     {
-      "text": "Impatience grandissante",
+      "text": "Étonnement discret",
       "category": "Neutre"
     },
     {
-      "text": "Solennité grave",
+      "text": "Distraction passagère",
       "category": "Neutre"
     },
     {
-      "text": "Apathie totale",
+      "text": "Neutralité polie",
       "category": "Neutre"
     },
     {
-      "text": "Lucidité froide",
+      "text": "Recueillement silencieux",
       "category": "Neutre"
     },
     {
-      "text": "Suspicion constante",
+      "text": "Nostalgie douce",
+      "category": "Neutre"
+    },
+    {
+      "text": "Rêverie pensive",
       "category": "Neutre"
     }
   ],
   "locations": [
     {
-      "text": "Un wagon couchette",
+      "text": "Un ascenseur en panne",
       "category": "Huis clos"
     },
     {
-      "text": "Une cellule de garde",
+      "text": "Une cabine de téléphérique",
       "category": "Huis clos"
     },
     {
-      "text": "La réserve d'un magasin",
+      "text": "Le cockpit d'un avion",
       "category": "Huis clos"
     },
     {
-      "text": "Une cabine d'essayage",
+      "text": "Une chambre froide",
       "category": "Huis clos"
     },
     {
-      "text": "Une salle d'attente",
+      "text": "Un confessionnal d'église",
       "category": "Huis clos"
     },
     {
-      "text": "Le bunker d'un particulier",
+      "text": "Le bureau du proviseur",
       "category": "Huis clos"
     },
     {
-      "text": "Un compartiment de train",
+      "text": "La cuisine d'un restaurant",
       "category": "Huis clos"
     },
     {
-      "text": "La loge d'un comédien",
+      "text": "Un sauna scandinave",
       "category": "Huis clos"
     },
     {
-      "text": "Un hangar à bateaux",
+      "text": "Un sas de décontamination",
       "category": "Huis clos"
     },
     {
-      "text": "Une chambre d'hôpital",
+      "text": "Un photomaton de gare",
       "category": "Huis clos"
     },
     {
-      "text": "Un camion de déménagement",
+      "text": "Un sous-marin scientifique",
       "category": "Huis clos"
     },
     {
-      "text": "La régie d'un théâtre",
+      "text": "Une chambre forte blindée",
       "category": "Huis clos"
     },
     {
-      "text": "Un sous-sol d'archives",
-      "category": "Huis clos"
-    },
-    {
-      "text": "Une station-service de nuit",
+      "text": "La caisse d'un supermarché",
       "category": "Quotidien"
     },
     {
-      "text": "Un parking souterrain",
+      "text": "Un salon de coiffure",
       "category": "Quotidien"
     },
     {
-      "text": "Un marché aux puces",
+      "text": "Un lavomatic de quartier",
       "category": "Quotidien"
     },
     {
-      "text": "Une cantine d'entreprise",
+      "text": "Une salle de classe",
       "category": "Quotidien"
     },
     {
-      "text": "Un hall d'immeuble",
+      "text": "Un cabinet de vétérinaire",
       "category": "Quotidien"
     },
     {
-      "text": "Une agence immobilière",
+      "text": "Une terrasse de café",
       "category": "Quotidien"
     },
     {
-      "text": "Un terrain de camping",
+      "text": "Une boulangerie de quartier",
       "category": "Quotidien"
     },
     {
-      "text": "Une salle de sport",
+      "text": "Un quai de gare",
       "category": "Quotidien"
     },
     {
-      "text": "Le comptoir d'un bar",
+      "text": "Une salle des fêtes",
       "category": "Quotidien"
     },
     {
-      "text": "Une chambre d'hôtel",
+      "text": "Le comptoir d'une pharmacie",
       "category": "Quotidien"
     },
     {
-      "text": "Le banc d'un parc",
+      "text": "Un arrêt de bus",
       "category": "Quotidien"
     },
     {
-      "text": "Une voiture d'auto-école",
+      "text": "Une cuisine familiale",
       "category": "Quotidien"
     },
     {
-      "text": "Une jardinerie de quartier",
+      "text": "Un magasin de jouets",
       "category": "Quotidien"
     },
     {
-      "text": "Le guichet d'un péage",
+      "text": "Un guichet de banque",
       "category": "Quotidien"
     },
     {
-      "text": "Un station de lavage auto",
+      "text": "Une cabine téléphonique",
       "category": "Quotidien"
     },
     {
-      "text": "La passerelle d'un cargo",
+      "text": "Une librairie d'occasion",
+      "category": "Quotidien"
+    },
+    {
+      "text": "Une jungle tropicale",
       "category": "Aventure"
     },
     {
-      "text": "Un campement de bédouins",
+      "text": "La banquise arctique",
       "category": "Aventure"
     },
     {
-      "text": "Une grotte préhistorique",
+      "text": "Une pirogue sur l'Amazone",
       "category": "Aventure"
     },
     {
-      "text": "Le pont d'un voilier",
+      "text": "Une oasis du désert",
       "category": "Aventure"
     },
     {
-      "text": "Un sentier de randonnée",
+      "text": "Une mine d'or abandonnée",
       "category": "Aventure"
     },
     {
-      "text": "Un col de montagne",
+      "text": "Un canyon escarpé",
       "category": "Aventure"
     },
     {
-      "text": "La lisière d'une forêt",
+      "text": "Une crevasse de glacier",
       "category": "Aventure"
     },
     {
-      "text": "Un phare en mer",
+      "text": "Une île déserte",
       "category": "Aventure"
     },
     {
-      "text": "Une ruine antique",
+      "text": "Un temple perdu",
       "category": "Aventure"
     },
     {
-      "text": "Un camp de base",
+      "text": "Une plantation de thé",
       "category": "Aventure"
     },
     {
-      "text": "Un radeau de sauvetage",
+      "text": "Un sommet enneigé",
       "category": "Aventure"
     },
     {
-      "text": "Un fort militaire abandonné",
-      "category": "Aventure"
-    },
-    {
-      "text": "Un ring de boxe",
+      "text": "Un musée de cire",
       "category": "Insolite"
     },
     {
-      "text": "Le toit d'un gratte-ciel",
+      "text": "Une fabrique de mannequins",
       "category": "Insolite"
     },
     {
-      "text": "Les coulisses d'un défilé",
+      "text": "Un élevage d'alpagas",
       "category": "Insolite"
     },
     {
-      "text": "Un plateau de tournage",
+      "text": "Une armurerie médiévale",
       "category": "Insolite"
     },
     {
-      "text": "Une tente de cirque",
+      "text": "Une serre aux papillons",
       "category": "Insolite"
     },
     {
-      "text": "Le bord d'une piscine",
+      "text": "Un laboratoire de parfumeur",
       "category": "Insolite"
     },
     {
-      "text": "Un studio de radio",
+      "text": "Une cabane dans l'arbre",
       "category": "Insolite"
     },
     {
-      "text": "La tribune d'un stade",
+      "text": "Un observatoire astronomique",
       "category": "Insolite"
     },
     {
-      "text": "Un chenil municipal",
+      "text": "Une patinoire d'entraînement",
       "category": "Insolite"
     },
     {
-      "text": "Un funérarium municipal",
+      "text": "Une salle d'enchères",
+      "category": "Insolite"
+    },
+    {
+      "text": "Un atelier de lutherie",
       "category": "Insolite"
     }
   ],
   "eras": [
     {
-      "text": "Moyen Âge féodal",
+      "text": "L'Empire ottoman",
       "era": "Passé"
     },
     {
-      "text": "La ruée vers l'or",
+      "text": "L'ère Napoléonienne",
       "era": "Passé"
     },
     {
-      "text": "La Renaissance italienne",
+      "text": "Le Siècle des Lumières",
       "era": "Passé"
     },
     {
-      "text": "La Belle Époque",
+      "text": "L'ère Meiji",
       "era": "Passé"
     },
     {
-      "text": "L'Égypte des Pharaons",
+      "text": "Les pionniers de l'aviation",
       "era": "Passé"
     },
     {
-      "text": "La Rome antique",
+      "text": "L'Âge d'or hollywoodien",
       "era": "Passé"
     },
     {
-      "text": "Les années folles",
+      "text": "Les années hippies",
       "era": "Passé"
     },
     {
-      "text": "Guerre froide",
+      "text": "L'avènement du train",
       "era": "Passé"
     },
     {
-      "text": "La piraterie",
+      "text": "L'Espagne de l'Inquisition",
       "era": "Passé"
     },
     {
-      "text": "L'époque victorienne",
+      "text": "Le mouvement suffragiste",
       "era": "Passé"
     },
     {
-      "text": "Mai 68",
+      "text": "L'URSS des années 80",
       "era": "Passé"
     },
     {
-      "text": "La Révolution française",
+      "text": "La conquête polaire",
       "era": "Passé"
     },
     {
-      "text": "L'époque préhistorique",
+      "text": "L'Empire perse",
       "era": "Passé"
     },
     {
-      "text": "Les années disco",
+      "text": "L'après-guerre 1950",
       "era": "Passé"
     },
     {
-      "text": "Le Far West",
+      "text": "L'essor du jazz",
       "era": "Passé"
     },
     {
-      "text": "La Grèce antique",
+      "text": "La peste noire 1348",
       "era": "Passé"
     },
     {
-      "text": "L'occupation en 1942",
+      "text": "L'Empire carolingien",
       "era": "Passé"
     },
     {
-      "text": "L'apogée des Vikings",
+      "text": "L'âge du bronze",
       "era": "Passé"
     },
     {
-      "text": "Les années 90",
+      "text": "L'Indochine française",
       "era": "Passé"
     },
     {
-      "text": "Le Japon des Samouraïs",
+      "text": "Le Siècle d'or espagnol",
       "era": "Passé"
     },
     {
-      "text": "La prohibition américaine",
+      "text": "L'Athènes du Ve siècle",
       "era": "Passé"
     },
     {
-      "text": "La cour de Versailles",
+      "text": "La dynastie Ming",
       "era": "Passé"
     },
     {
-      "text": "L'Angleterre punk",
+      "text": "L'ère de la vapeur",
       "era": "Passé"
     },
     {
-      "text": "L'empire aztèque",
+      "text": "La fièvre du pétrole",
       "era": "Passé"
     },
     {
-      "text": "La crise de 1929",
+      "text": "Berlin des années 20",
       "era": "Passé"
     },
     {
-      "text": "Le monde d'aujourd'hui",
+      "text": "L'Empire khmer",
+      "era": "Passé"
+    },
+    {
+      "text": "Le règne de Cléopâtre",
+      "era": "Passé"
+    },
+    {
+      "text": "La Nouvelle-France",
+      "era": "Passé"
+    },
+    {
+      "text": "L'Islande médiévale",
+      "era": "Passé"
+    },
+    {
+      "text": "Les premiers Jeux olympiques",
+      "era": "Passé"
+    },
+    {
+      "text": "Le tourisme de masse",
       "era": "Présent"
     },
     {
-      "text": "L'ère des réseaux sociaux",
+      "text": "L'essor du travail nomade",
       "era": "Présent"
     },
     {
-      "text": "Le confinement récent",
+      "text": "La crise du logement",
       "era": "Présent"
     },
     {
-      "text": "La vie de bureau",
+      "text": "La mode du bien-être",
       "era": "Présent"
     },
     {
-      "text": "L'époque moderne",
+      "text": "L'économie de seconde main",
       "era": "Présent"
     },
     {
-      "text": "La crise écologique actuelle",
+      "text": "La frénésie du fast-fashion",
       "era": "Présent"
     },
     {
-      "text": "Le monde des start-ups",
+      "text": "Les livreurs à vélo",
       "era": "Présent"
     },
     {
-      "text": "La société de consommation",
+      "text": "L'inflation actuelle",
       "era": "Présent"
     },
     {
-      "text": "L'ère du smartphone",
+      "text": "La télé-réalité moderne",
       "era": "Présent"
     },
     {
-      "text": "Le quotidien urbain",
+      "text": "Le développement personnel",
       "era": "Présent"
     },
     {
-      "text": "La colocation étudiante",
-      "era": "Présent"
-    },
-    {
-      "text": "Le télétravail généralisé",
-      "era": "Présent"
-    },
-    {
-      "text": "La colonisation de Mars",
+      "text": "La colonisation lunaire",
       "era": "Futur"
     },
     {
-      "text": "L'ère des robots domestiques",
+      "text": "L'ère du tourisme spatial",
       "era": "Futur"
     },
     {
-      "text": "Un futur post-apocalyptique",
+      "text": "Les cités sous-marines",
       "era": "Futur"
     },
     {
-      "text": "La Terre sans eau",
+      "text": "L'immortalité biologique",
       "era": "Futur"
     },
     {
-      "text": "L'an 3000",
+      "text": "Les villes flottantes",
       "era": "Futur"
     },
     {
-      "text": "L'ère du clonage humain",
+      "text": "L'ère post-pétrole",
       "era": "Futur"
     },
     {
-      "text": "La dictature technologique",
+      "text": "Le premier contact extraterrestre",
       "era": "Futur"
     },
     {
-      "text": "Les voitures volantes",
+      "text": "Le transfert de conscience",
       "era": "Futur"
     },
     {
-      "text": "La fin du monde",
+      "text": "La régénération du climat",
       "era": "Futur"
     },
     {
-      "text": "L'exploration spatiale",
-      "era": "Futur"
-    },
-    {
-      "text": "Une cyber-dictature",
-      "era": "Futur"
-    },
-    {
-      "text": "Le futur post-technologique",
-      "era": "Futur"
-    },
-    {
-      "text": "L'intelligence artificielle reine",
+      "text": "La télépathie synthétique",
       "era": "Futur"
     }
   ],
