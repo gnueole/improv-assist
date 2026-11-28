@@ -1515,304 +1515,304 @@
   ],
   "characters": [
     {
-      "text": "Détective désabusé",
+      "text": "Avocat débutant",
+      "age": "environ 25 ans",
+      "accessory": "une mallette en cuir",
+      "gesture": "ajuste sans cesse sa cravate"
+    },
+    {
+      "text": "Chauffeur de taxi grincheux",
       "age": "environ 50 ans",
-      "accessory": "une loupe de poche",
-      "gesture": "ajuste sans cesse son chapeau"
+      "accessory": "un volant imaginaire",
+      "gesture": "marmonne en secouant la tête"
     },
     {
-      "text": "Vendeur de tapis pressé",
+      "text": "Mère de famille débordée",
+      "age": "environ 35 ans",
+      "accessory": "un doudou en peluche",
+      "gesture": "soupire en regardant sa montre"
+    },
+    {
+      "text": "Gardien de prison sévère",
+      "age": "environ 45 ans",
+      "accessory": "un trousseau de clés",
+      "gesture": "tape des mains pour faire avancer"
+    },
+    {
+      "text": "Tatoueur rebelle",
       "age": "environ 30 ans",
-      "accessory": "un mètre ruban enroulé",
-      "gesture": "se frotte nerveusement les mains"
+      "accessory": "un démographe",
+      "gesture": "se gratte le cou"
     },
     {
-      "text": "Professeur distrait",
-      "age": "60 ans",
-      "accessory": "des lunettes sur le bout du nez",
-      "gesture": "cherche partout ses affaires"
+      "text": "Agent immobilier hypocrite",
+      "age": "environ 40 ans",
+      "accessory": "une tablette tactile",
+      "gesture": "affiche un sourire forcé permanent"
     },
     {
-      "text": "Bourgeois snob",
-      "age": "45 ans",
-      "accessory": "un éventail en soie",
-      "gesture": "parle le menton levé"
+      "text": "Fleuriste romantique",
+      "age": "environ 60 ans",
+      "accessory": "un sécateur",
+      "gesture": "siffle une mélodie douce"
     },
     {
-      "text": "Artiste incompris",
-      "age": "25 ans",
-      "accessory": "un pinceau derrière l'oreille",
-      "gesture": "soupire de manière théâtrale"
+      "text": "Boucher bavard",
+      "age": "environ 55 ans",
+      "accessory": "un tablier blanc taché",
+      "gesture": "affûte un couteau fictif"
     },
     {
-      "text": "Médecin militaire",
-      "age": "40 ans",
-      "accessory": "un stéthoscope en métal",
-      "gesture": "se tient très droit en marchant"
+      "text": "Contrôleur du fisc méticuleux",
+      "age": "environ 48 ans",
+      "accessory": "une loupe de lecture",
+      "gesture": "hoche la tête négativement"
     },
     {
-      "text": "Pirate fatigué",
-      "age": "55 ans",
-      "accessory": "une longue-vue",
-      "gesture": "boite légèrement de la jambe droite"
+      "text": "Étudiant insomniaque",
+      "age": "environ 20 ans",
+      "accessory": "une thermos de café",
+      "gesture": "se frotte les yeux continuellement"
     },
     {
-      "text": "Espion gaffeur",
-      "age": "35 ans",
-      "accessory": "un journal avec deux trous",
-      "gesture": "regarde constamment derrière son épaule"
+      "text": "Déménageur épuisé",
+      "age": "environ 32 ans",
+      "accessory": "une sangle d'épaule",
+      "gesture": "se tient le bas du dos"
     },
     {
-      "text": "Garçon de café survolté",
-      "age": "22 ans",
-      "accessory": "un plateau invisible",
-      "gesture": "essuie sans cesse un verre imaginaire"
+      "text": "Chirurgien arrogant",
+      "age": "environ 52 ans",
+      "accessory": "des gants en latex",
+      "gesture": "regarde ses interlocuteurs de haut"
     },
     {
-      "text": "Guide de musée ennuyé",
-      "age": "50 ans",
-      "accessory": "un parapluie fermé",
-      "gesture": "baille discrètement à chaque phrase"
-    },
-    {
-      "text": "Chef cuisinier colérique",
-      "age": "45 ans",
-      "accessory": "une cuillère en bois",
-      "gesture": "tape sur les surfaces pour insister"
-    },
-    {
-      "text": "Concierge curieuse",
-      "age": "65 ans",
-      "accessory": "un trousseau de clés bruyant",
-      "gesture": "écoute aux portes imaginaires"
-    },
-    {
-      "text": "Dompteur de fauves peureux",
-      "age": "28 ans",
-      "accessory": "un fouet miniature",
+      "text": "Cambrioleur malchanceux",
+      "age": "environ 28 ans",
+      "accessory": "un pied-de-biche",
       "gesture": "sursaute au moindre bruit"
     },
     {
-      "text": "Astronaute nostalgique",
-      "age": "38 ans",
-      "accessory": "un casque de moto",
-      "gesture": "regarde le plafond comme si c'était l'espace"
+      "text": "Animateur de colo dépassé",
+      "age": "environ 22 ans",
+      "accessory": "un sifflet en plastique",
+      "gesture": "se tient la tête à deux mains"
     },
     {
-      "text": "Aventurier d'appartement",
-      "age": "30 ans",
-      "accessory": "une boussole de poche",
-      "gesture": "consulte sa boussole à chaque pas"
+      "text": "Antiquaire arnaqueur",
+      "age": "environ 65 ans",
+      "accessory": "une loupe de bijoutier",
+      "gesture": "caresse son menton en réfléchissant"
     },
     {
-      "text": "Chimiste fou",
-      "age": "70 ans",
-      "accessory": "une fiole vide",
-      "gesture": "ricane après chaque explication"
+      "text": "Maître-nageur dragueur",
+      "age": "environ 26 ans",
+      "accessory": "des lunettes de soleil",
+      "gesture": "bombe le torse exagérément"
     },
     {
-      "text": "Mime bavard",
-      "age": "24 ans",
-      "accessory": "des gants blancs",
-      "gesture": "fait des gestes amples puis s'excuse de parler"
+      "text": "Boulanger lève-tôt",
+      "age": "environ 42 ans",
+      "accessory": "un rouleau à pâtisserie",
+      "gesture": "bâille à s'en décrocher la mâchoire"
     },
     {
-      "text": "Horloger maniaque",
-      "age": "58 ans",
-      "accessory": "une pince fine",
-      "gesture": "nettoie ses lunettes toutes les minutes"
+      "text": "Notaire rigide",
+      "age": "environ 58 ans",
+      "accessory": "un tampon en bois",
+      "gesture": "replace ses lunettes sur son nez"
     },
     {
-      "text": "Magicien raté",
-      "age": "32 ans",
-      "accessory": "un jeu de cartes abîmé",
-      "gesture": "fait tomber ses accessoires"
+      "text": "Stagiaire terrifié",
+      "age": "environ 19 ans",
+      "accessory": "un bloc-notes corné",
+      "gesture": "tremble des mains en prenant des notes"
     },
     {
-      "text": "Boxeur poète",
-      "age": "29 ans",
-      "accessory": "des bandages aux mains",
-      "gesture": "récite des vers en boxant l'air"
+      "text": "Vétérinaire passionné",
+      "age": "environ 36 ans",
+      "accessory": "un stéthoscope",
+      "gesture": "parle avec une voix exagérément douce"
     },
     {
-      "text": "Bibliothécaire autoritaire",
-      "age": "62 ans",
-      "accessory": "une règle en bois",
-      "gesture": "fait 'chut' en levant l'index"
+      "text": "Pâtissier perfectionniste",
+      "age": "environ 38 ans",
+      "accessory": "une poche à douille",
+      "gesture": "vérifie l'alignement de chaque objet"
     },
     {
-      "text": "Journaliste à potins",
-      "age": "27 ans",
-      "accessory": "un carnet à spirales",
-      "gesture": "écrit frénétiquement en murmurant"
+      "text": "Caissière blasée",
+      "age": "environ 24 ans",
+      "accessory": "un douchette de code-barres",
+      "gesture": "mâche du chewing-gum lentement"
     },
     {
-      "text": "Jardinier zen",
-      "age": "52 ans",
-      "accessory": "un sécateur rouillé",
-      "gesture": "caresse doucement les plantes invisibles"
+      "text": "Entraîneur de foot colérique",
+      "age": "environ 47 ans",
+      "accessory": "un chronomètre au cou",
+      "gesture": "gesticule frénétiquement au bord du terrain"
     },
     {
-      "text": "Cow-boy allergique",
-      "age": "33 ans",
-      "accessory": "un lasso en corde",
-      "gesture": "éternue avant de parler"
+      "text": "Vendeur d'autos malhonnête",
+      "age": "environ 43 ans",
+      "accessory": "une carte de visite",
+      "gesture": "tape de manière amicale sur l'épaule"
     },
     {
-      "text": "Facteur pressé",
-      "age": "42 ans",
-      "accessory": "une sacoche en cuir",
-      "gesture": "regarde sa montre toutes les dix secondes"
+      "text": "Hôtesse de l'air stressée",
+      "age": "environ 31 ans",
+      "accessory": "un gilet de sauvetage",
+      "gesture": "recoiffe son chignon en permanence"
     },
     {
-      "text": "Clerc de notaire endormi",
-      "age": "48 ans",
-      "accessory": "une pile de dossiers",
-      "gesture": "lutte constamment contre le sommeil"
+      "text": "Critique gastronomique impitoyable",
+      "age": "environ 54 ans",
+      "accessory": "un carnet relié en cuir",
+      "gesture": "grimace après avoir senti l'air"
     },
     {
-      "text": "Clown triste",
-      "age": "35 ans",
-      "accessory": "un nez rouge en mousse",
-      "gesture": "essuie une larme imaginaire"
-    },
-    {
-      "text": "Styliste excentrique",
-      "age": "29 ans",
+      "text": "Coiffeur potinier",
+      "age": "environ 33 ans",
       "accessory": "une paire de ciseaux",
-      "gesture": "mesure les vêtements des autres du regard"
+      "gesture": "penche la tête de côté pour écouter"
     },
     {
-      "text": "Inventeur de génie incompris",
-      "age": "41 ans",
-      "accessory": "une clé à molette",
-      "gesture": "manipule un objet invisible"
+      "text": "Retraité râleur",
+      "age": "environ 71 ans",
+      "accessory": "une canne en bois",
+      "gesture": "pointe la canne pour désigner les gens"
     },
     {
-      "text": "Pilote d'avion stressé",
-      "age": "36 ans",
-      "accessory": "des lunettes d'aviateur",
-      "gesture": "transpire abondamment"
+      "text": "Dépanneur informatique impatient",
+      "age": "environ 27 ans",
+      "accessory": "un tournevis de précision",
+      "gesture": "souffle fort en levant les yeux au ciel"
     },
     {
-      "text": "Pêcheur philosophe",
-      "age": "63 ans",
-      "accessory": "une canne à pêche télescopique",
-      "gesture": "regarde l'horizon en hochant la tête"
+      "text": "Danseur étoile exigeant",
+      "age": "environ 29 ans",
+      "accessory": "une serviette éponge",
+      "gesture": "s'étire la cheville sans s'arrêter"
     },
     {
-      "text": "Touriste perdu",
-      "age": "24 ans",
-      "accessory": "un plan papier froissé",
-      "gesture": "tourne le plan dans tous les sens"
+      "text": "Barman confident",
+      "age": "environ 45 ans",
+      "accessory": "un chiffon microfibre",
+      "gesture": "essuie un verre de manière rituelle"
     },
     {
-      "text": "Archéologue passionné",
-      "age": "47 ans",
-      "accessory": "un pinceau de fouille",
-      "gesture": "époussette la poussière sur les autres"
+      "text": "Moniteur d'auto-école anxieux",
+      "age": "environ 39 ans",
+      "accessory": "un volant de rechange",
+      "gesture": "s'agrippe au bord de son siège"
     },
     {
-      "text": "Super-héros à la retraite",
-      "age": "66 ans",
-      "accessory": "une cape trop petite",
-      "gesture": "se frotte le bas du dos en grimaçant"
+      "text": "Directrice d'école stricte",
+      "age": "environ 56 ans",
+      "accessory": "une règle plate",
+      "gesture": "croise les bras avec sévérité"
     },
     {
-      "text": "Voyageur temporel désorienté",
-      "age": "31 ans",
-      "accessory": "une montre à gousset",
-      "gesture": "demande sans cesse l'année en cours"
+      "text": "Poissonnier énergique",
+      "age": "environ 41 ans",
+      "accessory": "des gants de protection",
+      "gesture": "frappe dans ses mains humides"
     },
     {
-      "text": "Coach de vie survolté",
-      "age": "28 ans",
-      "accessory": "une gourde d'eau",
-      "gesture": "fait des grands gestes d'encouragement"
+      "text": "Pharmacien méfiant",
+      "age": "environ 49 ans",
+      "accessory": "un flacon de pilules",
+      "gesture": "observe par-dessus ses lunettes"
     },
     {
-      "text": "Roi sans royaume",
-      "age": "72 ans",
-      "accessory": "une couronne en carton",
-      "gesture": "salue majestueusement le vide"
-    },
-    {
-      "text": "Ramoneur joyeux",
-      "age": "19 ans",
-      "accessory": "une brosse à suie",
-      "gesture": "sifflote un air gai en travaillant"
-    },
-    {
-      "text": "Banquier avare",
-      "age": "54 ans",
-      "accessory": "une calculatrice",
-      "gesture": "compte ses doigts frénétiquement"
-    },
-    {
-      "text": "Photographe de mode snob",
-      "age": "33 ans",
-      "accessory": "un appareil photo suspendu",
-      "gesture": "cadre les visages avec ses mains"
-    },
-    {
-      "text": "Marionnettiste mélancolique",
-      "age": "46 ans",
-      "accessory": "une marionnette à gaine",
-      "gesture": "fait parler sa marionnette à sa place"
-    },
-    {
-      "text": "Chef de chantier autoritaire",
-      "age": "49 ans",
-      "accessory": "un plan de chantier enroulé",
-      "gesture": "crie ses instructions"
-    },
-    {
-      "text": "Musicien sans instrument",
-      "age": "25 ans",
-      "accessory": "une baguette de chef",
-      "gesture": "fredonne le rythme en permanence"
-    },
-    {
-      "text": "Sommelier prétentieux",
-      "age": "51 ans",
-      "accessory": "un verre à pied vide",
-      "gesture": "hume l'air en fermant les yeux"
-    },
-    {
-      "text": "Standardiste débordée",
-      "age": "23 ans",
+      "text": "DJ nostalgique",
+      "age": "environ 37 ans",
       "accessory": "un casque audio",
-      "gesture": "parle à plusieurs personnes en même temps"
+      "gesture": "hoche la tête au rythme de la musique"
     },
     {
-      "text": "Cireur de chaussures bavard",
-      "age": "57 ans",
-      "accessory": "un chiffon",
-      "gesture": "frotte les pieds de ses interlocuteurs"
+      "text": "Serrurier escroc",
+      "age": "environ 46 ans",
+      "accessory": "un passe-partout",
+      "gesture": "regarde discrètement autour de lui"
     },
     {
-      "text": "Acteur shakespearien tragique",
-      "age": "39 ans",
-      "accessory": "un crâne en plastique",
-      "gesture": "récite ses répliques avec emphase"
+      "text": "Thérapeute impassible",
+      "age": "environ 53 ans",
+      "accessory": "un stylo plume",
+      "gesture": "hoche la tête silencieusement"
     },
     {
-      "text": "Apiculteur distrait",
-      "age": "43 ans",
-      "accessory": "une grille de protection",
-      "gesture": "chasse les abeilles invisibles de son visage"
+      "text": "Éboueur joyeux",
+      "age": "environ 34 ans",
+      "accessory": "un gilet fluorescent",
+      "gesture": "fait un grand signe de la main"
     },
     {
-      "text": "Arbitre de catch tatillon",
-      "age": "44 ans",
-      "accessory": "un sifflet",
-      "gesture": "sépare les gens qui discutent de trop près"
+      "text": "Chasseur de têtes agressif",
+      "age": "environ 42 ans",
+      "accessory": "un smartphone",
+      "gesture": "tapote l'écran à toute vitesse"
     },
     {
-      "text": "Geek surexcité",
-      "age": "21 ans",
-      "accessory": "une console portable",
-      "gesture": "parle extrêmement vite avec un jargon technique"
+      "text": "Billeteur de cinéma ennuyé",
+      "age": "environ 21 ans",
+      "accessory": "un rouleau de tickets",
+      "gesture": "se ronge les ongles"
+    },
+    {
+      "text": "Secouriste héroïque",
+      "age": "environ 33 ans",
+      "accessory": "une trousse de premier secours",
+      "gesture": "prend le pouls à son propre poignet"
+    },
+    {
+      "text": "Agent de sécurité méfiant",
+      "age": "environ 38 ans",
+      "accessory": "un talkie-walkie",
+      "gesture": "garde une main posée sur sa ceinture"
+    },
+    {
+      "text": "Astrologue convaincu",
+      "age": "environ 29 ans",
+      "accessory": "un jeu de tarot",
+      "gesture": "écarquille les yeux en fixant le ciel"
+    },
+    {
+      "text": "Fermier traditionnel",
+      "age": "environ 62 ans",
+      "accessory": "une casquette usée",
+      "gesture": "s'appuie lourdement sur ses hanches"
+    },
+    {
+      "text": "Garagiste débordé",
+      "age": "environ 51 ans",
+      "accessory": "une clé à molette",
+      "gesture": "s'essuie le front avec son avant-bras"
+    },
+    {
+      "text": "Inspecteur de l'hygiène intransigeant",
+      "age": "environ 44 ans",
+      "accessory": "un presse-papier",
+      "gesture": "passe un doigt sur les surfaces"
+    },
+    {
+      "text": "Soudeur concentré",
+      "age": "environ 35 ans",
+      "accessory": "un masque rabattable",
+      "gesture": "secoue les poignets pour les détendre"
+    },
+    {
+      "text": "Opérateur d'urgence paniqué",
+      "age": "environ 28 ans",
+      "accessory": "un casque téléphonique",
+      "gesture": "se mord la lèvre inférieure"
+    },
+    {
+      "text": "Arbitre de football incorruptible",
+      "age": "environ 39 ans",
+      "accessory": "un carton rouge",
+      "gesture": "souffle fort par les narines"
     }
   ],
   "animals": [
@@ -1859,44 +1859,44 @@
   ],
   "objects": [
     {
-      "text": "Un testament raturé",
-      "category": "Quotidien"
-    },
-    {
-      "text": "Une alliance d'occasion",
-      "category": "Quotidien"
-    },
-    {
-      "text": "Un test de grossesse",
-      "category": "Insolite"
-    },
-    {
-      "text": "Une urne funéraire",
-      "category": "Insolite"
-    },
-    {
-      "text": "Un téléphone crypté",
-      "category": "Technologie"
-    },
-    {
-      "text": "Un traceur GPS",
-      "category": "Technologie"
-    },
-    {
-      "text": "Une robe d'avocat",
-      "category": "Vêtement"
-    },
-    {
-      "text": "Un gilet pare-balles",
-      "category": "Vêtement"
-    },
-    {
-      "text": "Un marteau de juge",
+      "text": "Clef anglaise rouillée",
       "category": "Outil"
     },
     {
-      "text": "Un stéthoscope cassé",
+      "text": "Radio-réveil vintage",
+      "category": "Technologie"
+    },
+    {
+      "text": "Doudou effiloché",
+      "category": "Quotidien"
+    },
+    {
+      "text": "Perruque de clown",
+      "category": "Insolite"
+    },
+    {
+      "text": "Boîte à musique muette",
+      "category": "Insolite"
+    },
+    {
+      "text": "Manteau de fourrure",
+      "category": "Vêtement"
+    },
+    {
+      "text": "Perceuse sans fil",
       "category": "Outil"
+    },
+    {
+      "text": "Clé USB sécurisée",
+      "category": "Technologie"
+    },
+    {
+      "text": "Botte de chantier orpheline",
+      "category": "Vêtement"
+    },
+    {
+      "text": "Journal intime verrouillé",
+      "category": "Quotidien"
     }
   ]
 }
