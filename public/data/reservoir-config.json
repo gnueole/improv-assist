@@ -657,657 +657,657 @@
   ],
   "echauffements": [
     {
-      "text": "Le secret partagé",
-      "duration": "3 min",
-      "description": "Un joueur chuchote un secret dramatique à son partenaire qui doit réagir immédiatement avec stupéfaction."
-    },
-    {
-      "text": "L'avocat défenseur",
+      "text": "Zip Zap Zop",
       "duration": "5 min",
-      "description": "Un joueur doit défendre une faute banale mais embarrassante commise par son coéquipier."
+      "description": "Passez l'énergie en cercle en pointant un camarade et en disant Zip, Zap ou Zop."
     },
     {
-      "text": "Interruption d'urgence",
+      "text": "Le regard fixe",
+      "duration": "3 min",
+      "description": "Marchez dans l'espace et bloquez le regard avec quelqu'un jusqu'à croiser un autre partenaire."
+    },
+    {
+      "text": "Le miroir",
+      "duration": "5 min",
+      "description": "Par deux, reproduisez exactement et simultanément tous les mouvements de votre partenaire."
+    },
+    {
+      "text": "Compter jusqu'à vingt",
+      "duration": "5 min",
+      "description": "Le groupe doit compter jusqu'à vingt collectivement sans que deux personnes ne parlent en même temps."
+    },
+    {
+      "text": "La passe de prénom",
+      "duration": "3 min",
+      "description": "Lancez un regard et dites le prénom de la personne à qui vous envoyez la balle virtuelle."
+    },
+    {
+      "text": "Le mot à mot",
+      "duration": "5 min",
+      "description": "Construisez une histoire fluide à deux en disant un seul mot chacun votre tour."
+    },
+    {
+      "text": "La marche des émotions",
+      "duration": "4 min",
+      "description": "Déplacez-vous dans la pièce en adoptant progressivement l'émotion dictée par le meneur de jeu."
+    },
+    {
+      "text": "L'alphabet vivant",
+      "duration": "5 min",
+      "description": "Formez les lettres de l'alphabet avec votre corps, seul ou en vous associant à d'autres."
+    },
+    {
+      "text": "Le chef d'orchestre",
+      "duration": "5 min",
+      "description": "Un joueur devine qui mène les mouvements d'imitation répétés discrètement par tout le cercle."
+    },
+    {
+      "text": "La claque rythmique",
+      "duration": "3 min",
+      "description": "Faites circuler une tape fluide dans les mains le plus rapidement possible autour du cercle."
+    },
+    {
+      "text": "Chaises musicales vocales",
+      "duration": "5 min",
+      "description": "Changez de place dès qu'un mot-clé défini est prononcé dans l'histoire improvisée par le meneur."
+    },
+    {
+      "text": "Le téléphone sonore",
+      "duration": "4 min",
+      "description": "Transmettez un son et un geste précis de voisin en voisin sans les déformer."
+    },
+    {
+      "text": "Statue émotionnelle",
+      "duration": "4 min",
+      "description": "Prenez une posture immobile incarnant une émotion précise dès le signal sonore."
+    },
+    {
+      "text": "Le grand oui",
+      "duration": "3 min",
+      "description": "Acceptez chaque proposition d'action d'un camarade en criant oui avec enthousiasme."
+    },
+    {
+      "text": "L'objet imaginaire",
+      "duration": "5 min",
+      "description": "Faites passer un objet fictif en modifiant son poids et sa taille à chaque échange."
+    },
+    {
+      "text": "Le doublage vocal",
+      "duration": "5 min",
+      "description": "Un joueur fait les gestes sur scène pendant qu'un autre réalise sa voix en coulisse."
+    },
+    {
+      "text": "La démarche exagérée",
+      "duration": "4 min",
+      "description": "Imitez la démarche d'un partenaire en l'amplifiant progressivement sans moquerie."
+    },
+    {
+      "text": "Le cri primal",
       "duration": "2 min",
-      "description": "Entrer en scène pour interrompre une conversation banale en annonçant une nouvelle cruciale."
+      "description": "Libérez les tensions en poussant un cri collectif synchronisé sur le regard du meneur."
     },
     {
-      "text": "Les deux concierges",
-      "duration": "5 min",
-      "description": "Deux voisins colportent des rumeurs de quartier en inventant des secrets de plus en plus intimes."
-    },
-    {
-      "text": "Reproche silencieux",
-      "duration": "3 min",
-      "description": "Fixer son partenaire avec insistance jusqu'à ce qu'il devine et avoue sa faute."
-    },
-    {
-      "text": "Entretien d'embauche express",
-      "duration": "5 min",
-      "description": "Justifier un CV totalement falsifié en répondant aux questions piégées du recruteur."
-    },
-    {
-      "text": "Le témoin oculaire",
+      "text": "L'association de mots",
       "duration": "4 min",
-      "description": "Raconter un incident de rue en intégrant les détails improvisés par les témoins du groupe."
+      "description": "Dites le premier mot qui vous vient à l'esprit en rebondissant sur le mot précédent."
     },
     {
-      "text": "Accord aveugle",
-      "duration": "3 min",
-      "description": "Accepter immédiatement toutes les propositions de l'autre personnage sans jamais hésiter."
-    },
-    {
-      "text": "Le voisin gênant",
+      "text": "La marionnette",
       "duration": "5 min",
-      "description": "Tenter d'écourter poliment une conversation avec un voisin trop intrusif."
+      "description": "Un joueur manipule les membres d'un autre qui reste totalement relâché."
     },
     {
-      "text": "L'annonce d'élection",
+      "text": "Le tableau vivant",
+      "duration": "5 min",
+      "description": "Entrez un par un sur scène pour composer une scène figée cohérente."
+    },
+    {
+      "text": "Synchronisation des pas",
       "duration": "3 min",
-      "description": "Prononcer un discours solennel pour résoudre un problème domestique totalement insignifiant."
+      "description": "Marchez tous au même rythme et arrêtez-vous tous ensemble sans signal verbal."
     },
     {
-      "text": "La poignée de main",
+      "text": "Le duel de regards",
       "duration": "2 min",
-      "description": "Saisir la main d'un partenaire et adopter instantanément une relation d'amitié ou de rivalité."
+      "description": "Soutenez le regard d'un partenaire sans rire ni parler pendant une minute."
     },
     {
-      "text": "L'interrogatoire croisé",
-      "duration": "5 min",
-      "description": "Deux enquêteurs cuisinent un suspect qui doit maintenir un alibi fragile."
-    },
-    {
-      "text": "Dispute d'héritage",
-      "duration": "5 min",
-      "description": "Se disputer un objet sans valeur en lui prêtant un souvenir familial sentimental."
-    },
-    {
-      "text": "Le coup de téléphone",
+      "text": "La salutation absurde",
       "duration": "3 min",
-      "description": "Simuler une conversation téléphonique en révélant progressivement l'identité de l'interlocuteur."
+      "description": "Inventez une façon originale de saluer chaque personne que vous croisez dans l'espace."
     },
     {
-      "text": "L'aveu tardif",
+      "text": "Le chef de rang",
       "duration": "4 min",
-      "description": "Confesser un mensonge vieux de plusieurs années dès la première réplique de la scène."
+      "description": "Suivez la démarche du premier de la file en reproduisant exactement ses tics."
     },
     {
-      "text": "Le vendeur sous pression",
-      "duration": "5 min",
-      "description": "Convaincre un client méfiant d'acheter un véhicule d'occasion visiblement défectueux."
-    },
-    {
-      "text": "Retrouvailles inattendues",
+      "text": "Le solo de bruitages",
       "duration": "4 min",
-      "description": "Aborder un inconnu en faisant semblant de le reconnaître comme un ancien ami d'enfance."
+      "description": "Illustrez les actions de votre partenaire en faisant tous les bruitages à la voix."
     },
     {
-      "text": "Le dilemme moral",
-      "duration": "5 min",
-      "description": "Prendre une décision difficile sous les conseils contradictoires de deux proches."
-    },
-    {
-      "text": "Contrat sous contrainte",
+      "text": "La cascade de rires",
       "duration": "3 min",
-      "description": "Négocier un accord financier tout en essayant de cacher une grosse faute personnelle."
+      "description": "Transmettez un rire contagieux au voisin jusqu'à ce que tout le groupe rie."
     },
     {
-      "text": "Le conseil de famille",
-      "duration": "5 min",
-      "description": "Annoncer un choix de vie radical à des proches aux réactions très opposées."
-    },
-    {
-      "text": "L'addition litigieuse",
-      "duration": "4 min",
-      "description": "Négocier le partage d'une note de restaurant disproportionnée à la fin d'un repas entre amis."
-    },
-    {
-      "text": "Le rival de bureau",
-      "duration": "4 min",
-      "description": "Féliciter hypocritement un collègue qui vient d'obtenir la promotion que vous visiez."
-    },
-    {
-      "text": "La dispute de couple",
-      "duration": "5 min",
-      "description": "S'énerver sur un détail quotidien insignifiant qui masque une rancœur beaucoup plus profonde."
-    },
-    {
-      "text": "L'expert autoproclamé",
-      "duration": "4 min",
-      "description": "Donner des conseils très précis à quelqu'un sur un domaine qu'on ne maîtrise pas."
-    },
-    {
-      "text": "Le guichet fermé",
-      "duration": "4 min",
-      "description": "Tenter d'obtenir un document administratif urgent auprès d'un agent d'accueil inflexible."
-    },
-    {
-      "text": "La mise au point",
+      "text": "L'interrupteur d'énergie",
       "duration": "3 min",
-      "description": "Recadrer fermement un ami qui a dépassé les bornes tout en préservant la relation."
+      "description": "Passez d'un état de calme plat à une hyperactivité totale au claquement de doigts."
     },
     {
-      "text": "Le pacte secret",
-      "duration": "4 min",
-      "description": "Passer une alliance implicite par le regard pour piéger un troisième personnage."
-    },
-    {
-      "text": "La réconciliation forcée",
+      "text": "Le cadeau invisible",
       "duration": "5 min",
-      "description": "Tenter de faire la paix avec un ennemi sous la pression d'un médiateur autoritaire."
+      "description": "Offrez un paquet fictif à votre voisin en lui faisant deviner ce qu'il contient."
     },
     {
-      "text": "L'invité mystère",
-      "duration": "4 min",
-      "description": "Accueillir chaleureusement un inconnu chez soi sans avouer qu'on oublie son identité."
-    },
-    {
-      "text": "Le faux alibi",
+      "text": "La phrase sans E",
       "duration": "5 min",
-      "description": "Inventer à deux un emploi du temps commun pour se couvrir mutuellement face à une accusation."
+      "description": "Tenez une conversation simple en évitant d'utiliser la lettre la plus commune."
     },
     {
-      "text": "La rumeur incontrôlable",
-      "duration": "4 min",
-      "description": "Transmettre une confidence en l'exagérant à chaque fois qu'elle passe à un nouveau personnage."
-    },
-    {
-      "text": "L'entretien d'évaluation",
+      "text": "La machine humaine",
       "duration": "5 min",
-      "description": "Mener un bilan annuel tendu entre un patron intransigeant et un employé ambitieux."
+      "description": "Ajoutez chacun un geste et un son répétés pour former un engrenage collectif."
     },
     {
-      "text": "Le malentendu amoureux",
+      "text": "Le relais de rimes",
       "duration": "4 min",
-      "description": "Déclarer ses sentiments à une personne qui pense qu'on parle de son meilleur ami."
+      "description": "Poursuivez la phrase du camarade en improvisant un vers qui rime parfaitement."
     },
     {
-      "text": "La dispute de voisins",
-      "duration": "5 min",
-      "description": "Réclamer l'arrêt d'une nuisance sonore nocturne tout en restant faussement courtois."
+      "text": "L'accent improvisé",
+      "duration": "4 min",
+      "description": "Parlez avec un accent inventé dès qu'on vous adresse la parole."
     },
     {
-      "text": "Le passager impatient",
+      "text": "Le ping-pong verbal",
       "duration": "3 min",
-      "description": "Exprimer son énervement face à un retard de train auprès de son voisin de siège."
+      "description": "Échangez des mots le plus vite possible sans hésitation ni pause."
     },
     {
-      "text": "L'héritage surprise",
+      "text": "L'ombre portée",
       "duration": "4 min",
-      "description": "Découvrir la lecture des dernières volontés d'un proche excentrique chez le notaire."
+      "description": "Collez-vous derrière un joueur et reproduisez tous ses mouvements à l'identique."
     },
     {
-      "text": "Le secret de famille",
+      "text": "Le ralentisseur",
+      "duration": "4 min",
+      "description": "Exécutez une scène d'action du quotidien en mouvement très lent."
+    },
+    {
+      "text": "Chef d'orchestre vocal",
       "duration": "5 min",
-      "description": "Révéler une vérité tenue cachée depuis des années au cours d'un repas de fête."
+      "description": "Modulez le volume et la hauteur des voix du groupe avec des gestes."
     },
     {
-      "text": "Le démissionnaire",
-      "duration": "3 min",
-      "description": "Annoncer son départ immédiat de l'entreprise sans vouloir donner la véritable raison."
-    },
-    {
-      "text": "La plainte au propriétaire",
-      "duration": "4 min",
-      "description": "Exiger des réparations urgentes auprès d'un bailleur particulièrement de mauvaise foi."
-    },
-    {
-      "text": "Le marchandage serré",
-      "duration": "4 min",
-      "description": "Négocier fermement le prix d'un objet usagé lors d'une brocante."
-    },
-    {
-      "text": "L'intermédiaire gêné",
-      "duration": "4 min",
-      "description": "Transmettre les remarques agressives entre deux personnes qui refusent de se parler directement."
-    },
-    {
-      "text": "La colocation difficile",
+      "text": "Le changement de rôle",
       "duration": "5 min",
-      "description": "Négocier la répartition des tâches ménagères impayées avec un colocataire bordélique."
+      "description": "Tapez dans les mains en cours de scène pour échanger immédiatement vos personnages."
     },
     {
-      "text": "L'aveu de culpabilité",
-      "duration": "3 min",
-      "description": "Reconnaître soudainement sa responsabilité après un long moment de suspicion générale."
-    },
-    {
-      "text": "La rupture en public",
-      "duration": "4 min",
-      "description": "Rompre avec son partenaire au milieu d'un restaurant comble en restant discret."
-    },
-    {
-      "text": "La promesse impossible",
-      "duration": "4 min",
-      "description": "Accepter de rendre un service irréalisable pour ne pas décevoir un ami proche."
-    },
-    {
-      "text": "Le retard injustifiable",
-      "duration": "3 min",
-      "description": "Justifier un retard critique à une réunion importante par une excuse improbable."
-    },
-    {
-      "text": "La suspicion mutuelle",
-      "duration": "4 min",
-      "description": "Deux collègues se soupçonnent l'un l'autre d'avoir commis une lourde erreur professionnelle."
-    },
-    {
-      "text": "La confrontation amicale",
+      "text": "Le traducteur simultané",
       "duration": "5 min",
-      "description": "Avouer à son meilleur ami qu'on a des sentiments pour son conjoint."
+      "description": "Traduisez en français le discours parlé dans une langue complètement inventée."
     },
     {
-      "text": "Le procès d'intention",
+      "text": "Le mime d'espace",
       "duration": "4 min",
-      "description": "Accuser un partenaire de cacher des motifs égoïstes derrière un acte apparemment généreux."
+      "description": "Définissez les murs et objets d'une pièce invisible uniquement par le toucher."
     },
     {
-      "text": "L'adieu sur le quai",
+      "text": "L'interview décalée",
+      "duration": "5 min",
+      "description": "Répondez aux questions d'un journaliste en incarnant un personnage excentrique."
+    },
+    {
+      "text": "Le ballon brûlant",
       "duration": "3 min",
-      "description": "Se dire au revoir avant un long voyage sans oser avouer ses véritables émotions."
+      "description": "Passez-vous une balle imaginaire extrêmement chaude sans la faire tomber."
+    },
+    {
+      "text": "Les trois vérités",
+      "duration": "5 min",
+      "description": "Racontez une anecdote courte comportant un mensonge que le groupe doit déceler."
+    },
+    {
+      "text": "La sculpture d'argile",
+      "duration": "4 min",
+      "description": "Modelez le corps de votre partenaire sans parler pour lui donner une pose."
+    },
+    {
+      "text": "Le monologue collectif",
+      "duration": "5 min",
+      "description": "Incarnez une seule et même personne en alternant les phrases sans coupure."
+    },
+    {
+      "text": "Le cri d'animaux",
+      "duration": "3 min",
+      "description": "Retrouvez votre partenaire d'espèce uniquement en poussant le cri de l'animal attribué."
+    },
+    {
+      "text": "La démarche des âges",
+      "duration": "4 min",
+      "description": "Passez de la marche d'un enfant à celle d'une personne très âgée étape par étape."
+    },
+    {
+      "text": "Le chorus d'émotions",
+      "duration": "4 min",
+      "description": "Répétez en chœur la dernière phrase prononcée en intensifiant l'émotion."
+    },
+    {
+      "text": "Le saut du vide",
+      "duration": "3 min",
+      "description": "Projetez-vous sur scène sans idée et prononcez la première phrase qui vient."
+    },
+    {
+      "text": "Le cercle d'attention",
+      "duration": "3 min",
+      "description": "Faites passer une impulsion du regard autour du cercle avec un rythme parfait."
     }
   ],
   "emotions": [
     {
-      "text": "Fierté mal dissimulée",
+      "text": "Euphorie soudaine",
       "category": "Positive"
     },
     {
-      "text": "Enthousiasme débordant",
+      "text": "Complicité immédiate",
       "category": "Positive"
     },
     {
-      "text": "Soulagement immense",
+      "text": "Gratitude profonde",
       "category": "Positive"
     },
     {
-      "text": "Amour inconditionnel",
+      "text": "Confiance absolue",
       "category": "Positive"
     },
     {
-      "text": "Optimisme inébranlable",
+      "text": "Impatience joyeuse",
       "category": "Positive"
     },
     {
-      "text": "Tendresse infinie",
+      "text": "Empathie sincère",
       "category": "Positive"
     },
     {
-      "text": "Sérénité retrouvée",
+      "text": "Compassion naturelle",
       "category": "Positive"
     },
     {
-      "text": "Reconnaissance sincère",
+      "text": "Joie communicative",
       "category": "Positive"
     },
     {
-      "text": "Bonheur paisible",
+      "text": "Affection sincère",
       "category": "Positive"
     },
     {
-      "text": "Admiration secrète",
+      "text": "Sentiment d'accomplissement",
       "category": "Positive"
     },
     {
-      "text": "Élan d'espoir",
+      "text": "Passion créative",
       "category": "Positive"
     },
     {
-      "text": "Jubilation collective",
+      "text": "Sentiment de victoire",
       "category": "Positive"
     },
     {
-      "text": "Assurance inébranlable",
+      "text": "Apaisement immédiat",
       "category": "Positive"
     },
     {
-      "text": "Dévouement discret",
+      "text": "Ferveur communicative",
       "category": "Positive"
     },
     {
-      "text": "Ferveur partagée",
+      "text": "Élan de générosité",
       "category": "Positive"
     },
     {
-      "text": "Éblouissement soudain",
+      "text": "Sentiment de puissance",
       "category": "Positive"
     },
     {
-      "text": "Fierté secrète",
+      "text": "Fierté parentale",
       "category": "Positive"
     },
     {
-      "text": "Jalousie maladive",
+      "text": "Terrifiant pressentiment",
       "category": "Négative"
     },
     {
-      "text": "Honte dévorante",
+      "text": "Terreur absolue",
       "category": "Négative"
     },
     {
-      "text": "Amertume profonde",
+      "text": "Panique incontrôlable",
       "category": "Négative"
     },
     {
-      "text": "Frustration accumulée",
+      "text": "Rage incontrôlée",
       "category": "Négative"
     },
     {
-      "text": "Rancœur tenace",
+      "text": "Détresse profonde",
       "category": "Négative"
     },
     {
-      "text": "Déception amère",
+      "text": "Haine viscérale",
       "category": "Négative"
     },
     {
-      "text": "Colère contenue",
+      "text": "Répulsion viscérale",
       "category": "Négative"
     },
     {
-      "text": "Culpabilité écrasante",
+      "text": "Malaise grandissant",
       "category": "Négative"
     },
     {
-      "text": "Dégoût profond",
+      "text": "Sentiment de trahison",
       "category": "Négative"
     },
     {
-      "text": "Angoisse sourde",
+      "text": "Paranoïa galopante",
       "category": "Négative"
     },
     {
-      "text": "Exaspération maximale",
+      "text": "Remords tardifs",
       "category": "Négative"
     },
     {
-      "text": "Chagrin immense",
+      "text": "Désespoir total",
       "category": "Négative"
     },
     {
-      "text": "Tension nerveuse",
+      "text": "Sentiment d'impuissance",
       "category": "Négative"
     },
     {
-      "text": "Jalousie sournoise",
+      "text": "Rivalité féroce",
       "category": "Négative"
     },
     {
-      "text": "Dédain glacial",
+      "text": "Agacement sourd",
       "category": "Négative"
     },
     {
-      "text": "Humiliation publique",
+      "text": "Mépris ouvert",
       "category": "Négative"
     },
     {
-      "text": "Peur de l'échec",
+      "text": "Peur du ridicule",
       "category": "Négative"
     },
     {
-      "text": "Curiosité piquée",
+      "text": "Perplexité totale",
       "category": "Neutre"
     },
     {
-      "text": "Saisissement soudain",
+      "text": "Détachement émotionnel",
       "category": "Neutre"
     },
     {
-      "text": "Indifférence feinte",
+      "text": "Curiosité scientifique",
       "category": "Neutre"
     },
     {
-      "text": "Attente fébrile",
+      "text": "Concentration extrême",
       "category": "Neutre"
     },
     {
-      "text": "Réflexion intense",
+      "text": "Fascination hypnotique",
       "category": "Neutre"
     },
     {
-      "text": "Hésitation constante",
+      "text": "Prudence extrême",
       "category": "Neutre"
     },
     {
-      "text": "Scepticisme affiché",
+      "text": "Suspicion légitime",
       "category": "Neutre"
     },
     {
-      "text": "Surprise totale",
+      "text": "Étonnement muet",
       "category": "Neutre"
     },
     {
-      "text": "Résignation tranquille",
+      "text": "Déconnexion totale",
       "category": "Neutre"
     },
     {
-      "text": "Intérêt soudain",
+      "text": "Confusion mentale",
       "category": "Neutre"
     },
     {
-      "text": "Étonnement discret",
+      "text": "Hésitation brève",
       "category": "Neutre"
     },
     {
-      "text": "Distraction passagère",
+      "text": "Surprise mitigée",
       "category": "Neutre"
     },
     {
-      "text": "Neutralité polie",
+      "text": "Expectative silencieuse",
       "category": "Neutre"
     },
     {
-      "text": "Recueillement silencieux",
+      "text": "Recul critique",
       "category": "Neutre"
     },
     {
-      "text": "Nostalgie douce",
+      "text": "Impasse émotionnelle",
       "category": "Neutre"
     },
     {
-      "text": "Rêverie pensive",
+      "text": "Vigilance accrue",
       "category": "Neutre"
     }
   ],
   "locations": [
     {
-      "text": "Un ascenseur en panne",
+      "text": "Une cellule de dégrisement",
       "category": "Huis clos"
     },
     {
-      "text": "Une cabine de téléphérique",
+      "text": "Une limousine de luxe",
       "category": "Huis clos"
     },
     {
-      "text": "Le cockpit d'un avion",
+      "text": "Une cabine d'essayage",
       "category": "Huis clos"
     },
     {
-      "text": "Une chambre froide",
+      "text": "Un vestiaire d'arbitres",
       "category": "Huis clos"
     },
     {
-      "text": "Un confessionnal d'église",
+      "text": "Un compartiment de train",
       "category": "Huis clos"
     },
     {
-      "text": "Le bureau du proviseur",
+      "text": "Une réserve de magasin",
       "category": "Huis clos"
     },
     {
-      "text": "La cuisine d'un restaurant",
+      "text": "Une loge d'artiste",
       "category": "Huis clos"
     },
     {
-      "text": "Un sauna scandinave",
+      "text": "La remorque d'un camion",
       "category": "Huis clos"
     },
     {
-      "text": "Un sas de décontamination",
+      "text": "Un bunker souterrain",
       "category": "Huis clos"
     },
     {
-      "text": "Un photomaton de gare",
+      "text": "Une nacelle de montgolfière",
       "category": "Huis clos"
     },
     {
-      "text": "Un sous-marin scientifique",
+      "text": "Un grenier poussiéreux",
       "category": "Huis clos"
     },
     {
-      "text": "Une chambre forte blindée",
+      "text": "Une chambre d'hôtel",
       "category": "Huis clos"
     },
     {
-      "text": "La caisse d'un supermarché",
+      "text": "Un van aménagé",
+      "category": "Huis clos"
+    },
+    {
+      "text": "Une salle d'attente",
       "category": "Quotidien"
     },
     {
-      "text": "Un salon de coiffure",
+      "text": "Un parking souterrain",
       "category": "Quotidien"
     },
     {
-      "text": "Un lavomatic de quartier",
+      "text": "Une station-service de nuit",
       "category": "Quotidien"
     },
     {
-      "text": "Une salle de classe",
+      "text": "Un banc de parc",
       "category": "Quotidien"
     },
     {
-      "text": "Un cabinet de vétérinaire",
+      "text": "Une cantine d'entreprise",
       "category": "Quotidien"
     },
     {
-      "text": "Une terrasse de café",
+      "text": "Un salon de massage",
       "category": "Quotidien"
     },
     {
-      "text": "Une boulangerie de quartier",
+      "text": "Une agence immobilière",
       "category": "Quotidien"
     },
     {
-      "text": "Un quai de gare",
+      "text": "Un comptoir de pressing",
       "category": "Quotidien"
     },
     {
-      "text": "Une salle des fêtes",
+      "text": "Une déchetterie municipale",
       "category": "Quotidien"
     },
     {
-      "text": "Le comptoir d'une pharmacie",
+      "text": "Un stand de marché",
       "category": "Quotidien"
     },
     {
-      "text": "Un arrêt de bus",
+      "text": "Une salle de musculation",
       "category": "Quotidien"
     },
     {
-      "text": "Une cuisine familiale",
+      "text": "Un hall d'immeuble",
       "category": "Quotidien"
     },
     {
-      "text": "Un magasin de jouets",
-      "category": "Quotidien"
-    },
-    {
-      "text": "Un guichet de banque",
-      "category": "Quotidien"
-    },
-    {
-      "text": "Une cabine téléphonique",
-      "category": "Quotidien"
-    },
-    {
-      "text": "Une librairie d'occasion",
-      "category": "Quotidien"
-    },
-    {
-      "text": "Une jungle tropicale",
+      "text": "Un camp de base",
       "category": "Aventure"
     },
     {
-      "text": "La banquise arctique",
+      "text": "Une grotte sombre",
       "category": "Aventure"
     },
     {
-      "text": "Une pirogue sur l'Amazone",
+      "text": "Un pont de singe",
       "category": "Aventure"
     },
     {
-      "text": "Une oasis du désert",
+      "text": "Le pont d'un voilier",
       "category": "Aventure"
     },
     {
-      "text": "Une mine d'or abandonnée",
+      "text": "Un sentier escarpé",
       "category": "Aventure"
     },
     {
-      "text": "Un canyon escarpé",
+      "text": "Des ruines de château",
       "category": "Aventure"
     },
     {
-      "text": "Une crevasse de glacier",
+      "text": "Une forêt dense",
       "category": "Aventure"
     },
     {
-      "text": "Une île déserte",
+      "text": "Un radeau de sauvetage",
       "category": "Aventure"
     },
     {
-      "text": "Un temple perdu",
+      "text": "Un poste frontière isolé",
       "category": "Aventure"
     },
     {
-      "text": "Une plantation de thé",
+      "text": "L'épave d'un navire",
       "category": "Aventure"
     },
     {
-      "text": "Un sommet enneigé",
+      "text": "Le bord d'un cratère",
       "category": "Aventure"
     },
     {
-      "text": "Un musée de cire",
+      "text": "Un campement nomade",
+      "category": "Aventure"
+    },
+    {
+      "text": "Une chambre funéraire",
       "category": "Insolite"
     },
     {
-      "text": "Une fabrique de mannequins",
+      "text": "Les coulisses d'un cirque",
       "category": "Insolite"
     },
     {
-      "text": "Un élevage d'alpagas",
+      "text": "Une régie de télévision",
       "category": "Insolite"
     },
     {
-      "text": "Une armurerie médiévale",
+      "text": "Un carrousel à bagages",
       "category": "Insolite"
     },
     {
-      "text": "Une serre aux papillons",
+      "text": "Un food-truck",
       "category": "Insolite"
     },
     {
-      "text": "Un laboratoire de parfumeur",
+      "text": "Une salle d'autopsie",
       "category": "Insolite"
     },
     {
-      "text": "Une cabane dans l'arbre",
+      "text": "Un ring de catch",
       "category": "Insolite"
     },
     {
-      "text": "Un observatoire astronomique",
+      "text": "Un box de cheval",
       "category": "Insolite"
     },
     {
-      "text": "Une patinoire d'entraînement",
+      "text": "Un stand de tir",
       "category": "Insolite"
     },
     {
-      "text": "Une salle d'enchères",
+      "text": "Un studio de radio",
       "category": "Insolite"
     },
     {
-      "text": "Un atelier de lutherie",
+      "text": "Une cabine de DJ",
+      "category": "Insolite"
+    },
+    {
+      "text": "Un atelier de peinture",
+      "category": "Insolite"
+    },
+    {
+      "text": "Un refuge pour animaux",
       "category": "Insolite"
     }
   ],
