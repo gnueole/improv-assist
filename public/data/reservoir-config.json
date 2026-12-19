@@ -1313,203 +1313,203 @@
   ],
   "eras": [
     {
-      "text": "L'Empire ottoman",
+      "text": "Rome antique",
       "era": "Passé"
     },
     {
-      "text": "L'ère Napoléonienne",
+      "text": "Égypte des Pharaons",
       "era": "Passé"
     },
     {
-      "text": "Le Siècle des Lumières",
+      "text": "Les Vikings en Angleterre",
       "era": "Passé"
     },
     {
-      "text": "L'ère Meiji",
+      "text": "La Ruée vers l'or",
       "era": "Passé"
     },
     {
-      "text": "Les pionniers de l'aviation",
+      "text": "La Renaissance italienne",
       "era": "Passé"
     },
     {
-      "text": "L'Âge d'or hollywoodien",
+      "text": "Le Far West",
       "era": "Passé"
     },
     {
-      "text": "Les années hippies",
+      "text": "La Belle Époque",
       "era": "Passé"
     },
     {
-      "text": "L'avènement du train",
+      "text": "La Prohibition",
       "era": "Passé"
     },
     {
-      "text": "L'Espagne de l'Inquisition",
+      "text": "La Révolution française",
       "era": "Passé"
     },
     {
-      "text": "Le mouvement suffragiste",
+      "text": "Les années Disco",
       "era": "Passé"
     },
     {
-      "text": "L'URSS des années 80",
+      "text": "L'Angleterre victorienne",
       "era": "Passé"
     },
     {
-      "text": "La conquête polaire",
+      "text": "La Guerre froide",
       "era": "Passé"
     },
     {
-      "text": "L'Empire perse",
+      "text": "Les années 90",
       "era": "Passé"
     },
     {
-      "text": "L'après-guerre 1950",
+      "text": "Mai 68",
       "era": "Passé"
     },
     {
-      "text": "L'essor du jazz",
+      "text": "Le Moyen Âge féodal",
       "era": "Passé"
     },
     {
-      "text": "La peste noire 1348",
+      "text": "La Préhistoire",
       "era": "Passé"
     },
     {
-      "text": "L'Empire carolingien",
+      "text": "Le Japon des Samouraïs",
       "era": "Passé"
     },
     {
-      "text": "L'âge du bronze",
+      "text": "Les Années folles",
       "era": "Passé"
     },
     {
-      "text": "L'Indochine française",
+      "text": "Versailles sous Louis XIV",
       "era": "Passé"
     },
     {
-      "text": "Le Siècle d'or espagnol",
+      "text": "La Piraterie des Caraïbes",
       "era": "Passé"
     },
     {
-      "text": "L'Athènes du Ve siècle",
+      "text": "La construction des Pyramides",
       "era": "Passé"
     },
     {
-      "text": "La dynastie Ming",
+      "text": "La Première Guerre mondiale",
       "era": "Passé"
     },
     {
-      "text": "L'ère de la vapeur",
+      "text": "La Grande Dépression",
       "era": "Passé"
     },
     {
-      "text": "La fièvre du pétrole",
+      "text": "L'ère des Mayas",
       "era": "Passé"
     },
     {
-      "text": "Berlin des années 20",
+      "text": "L'époque des Gladiateurs",
       "era": "Passé"
     },
     {
-      "text": "L'Empire khmer",
-      "era": "Passé"
-    },
-    {
-      "text": "Le règne de Cléopâtre",
-      "era": "Passé"
-    },
-    {
-      "text": "La Nouvelle-France",
-      "era": "Passé"
-    },
-    {
-      "text": "L'Islande médiévale",
-      "era": "Passé"
-    },
-    {
-      "text": "Les premiers Jeux olympiques",
-      "era": "Passé"
-    },
-    {
-      "text": "Le tourisme de masse",
+      "text": "L'ère des réseaux sociaux",
       "era": "Présent"
     },
     {
-      "text": "L'essor du travail nomade",
+      "text": "La culture du télétravail",
       "era": "Présent"
     },
     {
-      "text": "La crise du logement",
+      "text": "L'essor de l'IA",
       "era": "Présent"
     },
     {
-      "text": "La mode du bien-être",
+      "text": "Le boom du streaming",
       "era": "Présent"
     },
     {
-      "text": "L'économie de seconde main",
+      "text": "La crise climatique",
       "era": "Présent"
     },
     {
-      "text": "La frénésie du fast-fashion",
+      "text": "L'ère du smartphone",
       "era": "Présent"
     },
     {
-      "text": "Les livreurs à vélo",
+      "text": "Le mouvement e-sport",
       "era": "Présent"
     },
     {
-      "text": "L'inflation actuelle",
+      "text": "L'ère des influenceurs",
       "era": "Présent"
     },
     {
-      "text": "La télé-réalité moderne",
+      "text": "Le mouvement Zéro Déchet",
       "era": "Présent"
     },
     {
-      "text": "Le développement personnel",
+      "text": "L'ère des podcasts",
       "era": "Présent"
     },
     {
-      "text": "La colonisation lunaire",
+      "text": "La mode du vintage",
+      "era": "Présent"
+    },
+    {
+      "text": "L'ère des start-ups",
+      "era": "Présent"
+    },
+    {
+      "text": "La colonisation de Mars",
       "era": "Futur"
     },
     {
-      "text": "L'ère du tourisme spatial",
+      "text": "L'ère des cyborgs",
       "era": "Futur"
     },
     {
-      "text": "Les cités sous-marines",
+      "text": "Le règne des robots",
       "era": "Futur"
     },
     {
-      "text": "L'immortalité biologique",
+      "text": "L'extinction des ressources",
       "era": "Futur"
     },
     {
-      "text": "Les villes flottantes",
+      "text": "La Terre post-apocalyptique",
       "era": "Futur"
     },
     {
-      "text": "L'ère post-pétrole",
+      "text": "L'ère de la téléportation",
       "era": "Futur"
     },
     {
-      "text": "Le premier contact extraterrestre",
+      "text": "Le voyage interstellaire",
       "era": "Futur"
     },
     {
-      "text": "Le transfert de conscience",
+      "text": "L'ère des hologrammes",
       "era": "Futur"
     },
     {
-      "text": "La régénération du climat",
+      "text": "Les guerres de l'eau",
       "era": "Futur"
     },
     {
-      "text": "La télépathie synthétique",
+      "text": "La dictature des algorithmes",
+      "era": "Futur"
+    },
+    {
+      "text": "L'effacement des mémoires",
+      "era": "Futur"
+    },
+    {
+      "text": "Les taxis volants",
+      "era": "Futur"
+    },
+    {
+      "text": "La Terre sans humains",
       "era": "Futur"
     }
   ],
@@ -1817,43 +1817,43 @@
   ],
   "animals": [
     {
-      "text": "Un pigeon somnambule",
-      "category": "Urbain"
-    },
-    {
-      "text": "Un lama rancunier",
-      "category": "Sauvage"
-    },
-    {
-      "text": "Un requin phobique",
-      "category": "Aquatique"
-    },
-    {
-      "text": "Un pingouin hyperactif",
-      "category": "Polaire"
-    },
-    {
-      "text": "Un moustique timide",
-      "category": "Insecte"
-    },
-    {
-      "text": "Un chat snob",
+      "text": "Un caniche autoritaire",
       "category": "Domestique"
     },
     {
-      "text": "Un sanglier poète",
-      "category": "Sauvage"
-    },
-    {
-      "text": "Un phoque nostalgique",
-      "category": "Polaire"
-    },
-    {
-      "text": "Une mouette bavarde",
+      "text": "Un rat hypocondriaque",
       "category": "Urbain"
     },
     {
-      "text": "Un crabe paranoïaque",
+      "text": "Une guêpe syndicaliste",
+      "category": "Insecte"
+    },
+    {
+      "text": "Un crocodile sentimental",
+      "category": "Sauvage"
+    },
+    {
+      "text": "Un morse coquet",
+      "category": "Polaire"
+    },
+    {
+      "text": "Un poulpe perfectionniste",
+      "category": "Aquatique"
+    },
+    {
+      "text": "Un corbeau kleptomane",
+      "category": "Urbain"
+    },
+    {
+      "text": "Un hamster insomniaque",
+      "category": "Domestique"
+    },
+    {
+      "text": "Un caméléon exhibitionniste",
+      "category": "Sauvage"
+    },
+    {
+      "text": "Une loutre prétentieuse",
       "category": "Aquatique"
     }
   ],
