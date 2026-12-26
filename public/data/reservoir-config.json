@@ -1,456 +1,456 @@
 {
   "scenarios": [
     {
-      "text": "L'ascenseur bloqué",
-      "category": "Huis clos",
-      "brief": "Deux rivaux professionnels se retrouvent bloqués entre deux étages juste avant une réunion décisive."
-    },
-    {
-      "text": "Mauvaise coupe de cheveux",
+      "text": "Le testament caché",
       "category": "Quotidien",
-      "brief": "Un client furieux découvre sa coupe dix minutes avant son premier rendez-vous amoureux."
+      "brief": "Deux frères découvrent une seconde version du testament de leur père juste avant l'arrivée du notaire."
     },
     {
-      "text": "Le chien disparu",
+      "text": "L'alliance perdue",
       "category": "Quotidien",
-      "brief": "Un garde d'animaux doit avouer au propriétaire sévère qu'il a perdu son précieux caniche."
+      "brief": "Un mari cherche désespérément sa bague dix minutes avant le dîner d'anniversaire de mariage."
     },
     {
-      "text": "Perdus en forêt",
-      "category": "Aventure",
-      "brief": "Deux randonneurs du dimanche réalisent qu'ils ont suivi la mauvaise carte à la tombée de la nuit."
-    },
-    {
-      "text": "Coupure de courant",
-      "category": "Huis clos",
-      "brief": "Pendant un dîner romantique, la lumière s'éteint et un bruit suspect retentit dans la cave."
-    },
-    {
-      "text": "La contravention contestée",
+      "text": "Refus de priorité",
       "category": "Quotidien",
-      "brief": "Un automobiliste essaie de convaincre un agent de police de ne pas lui mettre d'amende."
+      "brief": "Deux conducteurs bloqués face à face dans une ruelle étroite refusent obstinément de reculer."
     },
     {
-      "text": "Panne de carburant",
-      "category": "Aventure",
-      "brief": "Sur une route déserte, deux amis tombent en panne sèche au milieu de nulle part."
-    },
-    {
-      "text": "Discours d'inauguration",
+      "text": "Le secret du chef",
       "category": "Quotidien",
-      "brief": "Le maire a perdu son texte juste avant de monter sur scène devant tout le village."
+      "brief": "Un second de cuisine découvre que le grand chef utilise des plats surgelés industriels."
     },
     {
-      "text": "L'addition trop salée",
+      "text": "Démission en direct",
       "category": "Quotidien",
-      "brief": "Un couple réalise qu'il n'a aucun moyen de payer un repas gastronomique hors de prix."
+      "brief": "Un journaliste décide de régler ses comptes avec son patron pendant le journal télévisé."
     },
     {
-      "text": "Le voisin bricoleur",
+      "text": "La mauvaise lettre",
       "category": "Quotidien",
-      "brief": "Un habitant exaspéré monte frapper chez son voisin qui perce à six heures du matin."
+      "brief": "Une mère ouvre par erreur le courrier d'expulsion adressé discrètement à son fils adulte."
     },
     {
-      "text": "Contrôle fiscal surprise",
-      "category": "Huis clos",
-      "brief": "Un gérant de commerce tente de cacher ses irrégularités à une inspectrice très rigide."
-    },
-    {
-      "text": "La clé cassée",
-      "category": "Huis clos",
-      "brief": "La clé se casse dans la serrure alors qu'un gâteau brûle dans le four."
-    },
-    {
-      "text": "L'échange de manteaux",
-      "category": "Quotidien",
-      "brief": "En sortant du vestiaire, un homme réalise qu'il a pris la veste d'un inconnu contenant un mot étrange."
-    },
-    {
-      "text": "Premier cours de danse",
-      "category": "Quotidien",
-      "brief": "Un élève très gauche tente de faire bonne impression auprès d'une professeure exigente."
-    },
-    {
-      "text": "Erreur de livraison",
-      "category": "Quotidien",
-      "brief": "Le livreur apporte un carton mystérieux et encombrant chez une personne qui n'a rien commandé."
-    },
-    {
-      "text": "Le faux diplôme",
-      "category": "Quotidien",
-      "brief": "Un médecin réalise que son nouvel assistant a totalement menti sur ses compétences."
-    },
-    {
-      "text": "Perdu au musée",
+      "text": "Casting de mariage",
       "category": "Insolite",
-      "brief": "Un visiteur se retrouve enfermé dans une aile du musée après l'heure de fermeture."
+      "brief": "Une future mariée fait passer un entretien d'embauche rigoureux à ses amies pour choisir sa témoin."
     },
     {
-      "text": "Rivalité en cuisine",
+      "text": "Retrouvailles aux urgences",
       "category": "Quotidien",
-      "brief": "Deux chefs étoilés doivent partager le même plan de travail durant un grand concours."
+      "brief": "Deux ex-fiancés se retrouvent côte à côte dans une salle d'attente d'hôpital après cinq ans."
     },
     {
-      "text": "Le billet gagnant",
+      "text": "Le prix Nobel",
       "category": "Quotidien",
-      "brief": "Deux collègues pensent tous deux être le propriétaire légitime du ticket de loterie victorieux."
+      "brief": "Deux chercheurs universitaires se disputent la paternité d'une découverte avant la remise du prix."
     },
     {
-      "text": "Le sosie du patron",
-      "category": "Insolite",
-      "brief": "Un employé croise dans la rue un homme qui ressemble exactement à son PDG et le suit."
-    },
-    {
-      "text": "Permis de conduire",
-      "category": "Quotidien",
-      "brief": "Un candidat très stressé passe son examen avec un inspecteur particulièrement impassible."
-    },
-    {
-      "text": "Rétrogradation surprise",
+      "text": "Erreur de chambre",
       "category": "Huis clos",
-      "brief": "Un cadre apprend qu'il doit désormais exécuter les ordres de son ancien stagiaire."
+      "brief": "Un voyagiste trompé par sa clé entre dans la chambre d'un client impatient et s'y installe."
     },
     {
-      "text": "Infiltration dans la fête",
-      "category": "Aventure",
-      "brief": "Deux adolescents tentent de s'introduire dans une soirée VIP sans être sur la liste d'invités."
-    },
-    {
-      "text": "Camping sous l'orage",
-      "category": "Aventure",
-      "brief": "La tente s'envole sous une pluie battante et les campeurs cherchent un abri en urgence."
-    },
-    {
-      "text": "Secret de polichinelle",
-      "category": "Quotidien",
-      "brief": "Tout le bureau est au courant d'une grande nouvelle sauf le principal intéressé."
-    },
-    {
-      "text": "Le meuble en kit",
-      "category": "Quotidien",
-      "brief": "Un couple au bord de la crise de nerfs tente de monter une armoire sans la notice."
-    },
-    {
-      "text": "L'objet cassé",
-      "category": "Quotidien",
-      "brief": "Un enfant tente de recoller un vase de valeur avant le retour imminent de ses parents."
-    },
-    {
-      "text": "Baignade interdite",
-      "category": "Aventure",
-      "brief": "Deux amis se font surprendre par le garde-champêtre après s'être baignés dans un lac privé."
-    },
-    {
-      "text": "L'audition manquée",
-      "category": "Quotidien",
-      "brief": "Un comédien arrive avec une heure de retard et tente de convaincre le metteur en scène épuisé."
-    },
-    {
-      "text": "Vente aux enchères",
-      "category": "Quotidien",
-      "brief": "Un acheteur lève la main par inadvertance et remporte un objet extrêmement coûteux."
-    },
-    {
-      "text": "Bloqués au rayon frais",
+      "text": "L'héritage du sous-sol",
       "category": "Huis clos",
-      "brief": "Un client et un vendeur se retrouvent enfermés dans la chambre froide d'un supermarché."
+      "brief": "Deux sœurs vident le grenier familial et découvrent des lettres révélant un lourd secret."
     },
     {
-      "text": "Panne de réveil",
-      "category": "Quotidien",
-      "brief": "Un employé arrive en retard et débraillé à une présentation cruciale."
-    },
-    {
-      "text": "Cousins éloignés",
-      "category": "Quotidien",
-      "brief": "Un hôte reçoit un membre de sa famille qu'il n'a pas vu depuis vingt ans."
-    },
-    {
-      "text": "L'amateur de cartes",
-      "category": "Insolite",
-      "brief": "Un joueur du dimanche prétend lire l'avenir dans des cartes de poker pour dépanner un ami."
-    },
-    {
-      "text": "Erreur de costume",
-      "category": "Insolite",
-      "brief": "Un invité arrive en déguisement de poussin à une soirée habillée qui n'était pas costumée."
-    },
-    {
-      "text": "Le bébé qui pleure",
-      "category": "Quotidien",
-      "brief": "Deux jeunes parents désemparés essaient désespérément d'endormir le bébé au milieu de la nuit."
-    },
-    {
-      "text": "Rivalité sportive",
-      "category": "Quotidien",
-      "brief": "Deux coureurs amateurs s'affrontent pour franchir en premier la ligne d'arrivée d'une course locale."
-    },
-    {
-      "text": "La valise ouverte",
-      "category": "Quotidien",
-      "brief": "Une valise craque et déverse son contenu intime au milieu d'un hall d'aéroport très fréquenté."
-    },
-    {
-      "text": "L'allergie soudaine",
-      "category": "Quotidien",
-      "brief": "Pendant un premier rendez-vous au restaurant, un convive fait une réaction allergique."
-    },
-    {
-      "text": "Le tatouage raté",
-      "category": "Insolite",
-      "brief": "Un client découvre que le tatoueur s'est trompé dans l'orthographe du prénom de sa fiancée."
-    },
-    {
-      "text": "Vol de vélo",
-      "category": "Quotidien",
-      "brief": "Un homme surprend un inconnu en train d'essayer de détacher son propre vélo."
-    },
-    {
-      "text": "Fuite d'eau",
-      "category": "Quotidien",
-      "brief": "L'eau envahit l'appartement et le plombier refuse de se déplacer un dimanche."
-    },
-    {
-      "text": "Le grand ménage",
-      "category": "Quotidien",
-      "brief": "Deux colocataires se disputent les corvées après une fête dévastatrice dans l'appartement."
-    },
-    {
-      "text": "L'autographe manqué",
-      "category": "Quotidien",
-      "brief": "Un fan très enthousiaste confond une personne ordinaire avec une grande star de cinéma."
-    },
-    {
-      "text": "L'appel masqué",
-      "category": "Insolite",
-      "brief": "Un inconnu appelle pour proférer une menace absurde mais s'est manifestement trompé de numéro."
-    },
-    {
-      "text": "Cours de cuisine",
-      "category": "Quotidien",
-      "brief": "Un élève enchaîne les catastrophes culinaires sous le regard sévère du chef formateur."
-    },
-    {
-      "text": "Panne d'essence en mer",
+      "text": "Le dernier billet",
       "category": "Aventure",
-      "brief": "Un couple en pédalo se retrouve déporté par le courant loin des plages."
+      "brief": "Deux voyageurs essaient de racheter à prix d'or l'unique place restante pour le dernier vol."
     },
     {
-      "text": "La séance photo",
+      "text": "Coup de foudre suspect",
       "category": "Quotidien",
-      "brief": "Un photographe perfectionniste tente de faire poser une famille où tout le monde se dispute."
+      "brief": "Un père est persuadé que la nouvelle fiancée fortunée de son fils est une arnaqueuse."
     },
     {
-      "text": "Le chat coincé",
-      "category": "Quotidien",
-      "brief": "Un pompier essaie de sauver un chat dans un arbre alors que son propriétaire panique."
+      "text": "Le pacte de rupture",
+      "category": "Huis clos",
+      "brief": "Un couple se donne exactement une heure dans leur salon pour répartir leurs biens avant le départ."
     },
     {
-      "text": "Soirée karaoké",
+      "text": "Le tableau volé",
+      "category": "Insolite",
+      "brief": "Un gardien de nuit surprend un collègue en train de décrocher une œuvre d'art de valeur."
+    },
+    {
+      "text": "Le stagiaire promu",
       "category": "Quotidien",
-      "brief": "Deux collègues timides doivent chanter un duo romantique lors d'un séminaire d'entreprise."
+      "brief": "Un cadre d'expérience apprend que son jeune stagiaire d'un mois vient de devenir son supérieur."
+    },
+    {
+      "text": "Pression sur le témoin",
+      "category": "Huis clos",
+      "brief": "Un avocat tente de convaincre son témoin clé de ne pas modifier sa déposition à la dernière minute."
+    },
+    {
+      "text": "L'anniversaire oublié",
+      "category": "Quotidien",
+      "brief": "Un compagnon feint d'avoir tout préparé alors qu'il réalise en direct que c'est le jour J."
+    },
+    {
+      "text": "Rencontre sous le hangar",
+      "category": "Aventure",
+      "brief": "Deux clandestins découvrent qu'ils se sont cachés dans le même camion pour passer la frontière."
+    },
+    {
+      "text": "L'apéro des voisins",
+      "category": "Quotidien",
+      "brief": "Un hôte réalise en plein apéritif que son nouvel invité est l'homme qui l'a renversé à vélo."
+    },
+    {
+      "text": "Chantage au professeur",
+      "category": "Quotidien",
+      "brief": "Un étudiant essaie d'obtenir sa note de passage en menaçant de révéler une faute de son enseignant."
+    },
+    {
+      "text": "Le chalet isolé",
+      "category": "Huis clos",
+      "brief": "Deux randonneurs rivaux se retrouvent coincés par la tempête dans un abri d'une seule pièce."
+    },
+    {
+      "text": "Garde du perroquet",
+      "category": "Quotidien",
+      "brief": "Un couple en instance de divorce se bat pour savoir qui devra conserver l'oiseau de compagnie."
+    },
+    {
+      "text": "Le faux médium",
+      "category": "Insolite",
+      "brief": "Un escroc se fait démasquer en pleine consultation par un client qui s'avère être un illusionniste."
+    },
+    {
+      "text": "Fuite avant l'autel",
+      "category": "Aventure",
+      "brief": "Un futur marié paniqué supplie un chauffeur de taxi de rouler sans s'arrêter vers la gare."
+    },
+    {
+      "text": "Vol en première classe",
+      "category": "Huis clos",
+      "brief": "Un passager d'avion tente d'intervertir sa place économique avec celle d'un homme d'affaires."
+    },
+    {
+      "text": "Révélation sous hypnose",
+      "category": "Insolite",
+      "brief": "Un patient avoue une faute professionnelle embarrassante durant une séance de relaxation."
+    },
+    {
+      "text": "Le rival du banc",
+      "category": "Quotidien",
+      "brief": "Deux retraités s'affrontent quotidiennement pour occuper le seul banc à l'ombre du parc."
+    },
+    {
+      "text": "Entretien sous tension",
+      "category": "Quotidien",
+      "brief": "Le recruteur réalise que le candidat en face de lui est son ancien tyran de la cour d'école."
+    },
+    {
+      "text": "Panique en coulisses",
+      "category": "Quotidien",
+      "brief": "Le comédien principal refuse de monter sur scène à deux minutes du coup d'envoi de la pièce."
+    },
+    {
+      "text": "La valse des suspects",
+      "category": "Huis clos",
+      "brief": "Un détective privé interroge la gouvernante après la dissimulation d'un précieux bijou."
+    },
+    {
+      "text": "L'invité surprise",
+      "category": "Quotidien",
+      "brief": "Un homme invite son nouveau patron à dîner sans avoir prévenu sa compagne épuisée."
+    },
+    {
+      "text": "Saut en parachute",
+      "category": "Aventure",
+      "brief": "Un moniteur et son élève hésitent debout face au vide juste au moment d'ouvrir la porte."
+    },
+    {
+      "text": "Chantage au bureau",
+      "category": "Quotidien",
+      "brief": "Une secrétaire tombe sur un document financier confidentiel et affronte le directeur financier."
+    },
+    {
+      "text": "Dernier jour de garde",
+      "category": "Huis clos",
+      "brief": "Deux pompiers en fin de carrière reviennent sur une intervention qui a brisé leur amitié."
+    },
+    {
+      "text": "L'héritier imprévu",
+      "category": "Insolite",
+      "brief": "Un notaire annonce à une famille bourgeoise que leur père a légué sa fortune à son jardinier."
+    },
+    {
+      "text": "Le sosie du ministre",
+      "category": "Insolite",
+      "brief": "Un citoyen ordinaire est pris à partie dans la rue par un passant convaincu qu'il est un homme politique."
+    },
+    {
+      "text": "Billet de train perdu",
+      "category": "Aventure",
+      "brief": "Un voyageur essaie de convaincre un contrôleur sans pitié qu'il a bien acheté son titre."
+    },
+    {
+      "text": "Négociation de rançon",
+      "category": "Huis clos",
+      "brief": "Un ravisseur amateur stressé se fait donner des leçons d'organisation par sa propre victime."
+    },
+    {
+      "text": "Visite immobilière",
+      "category": "Quotidien",
+      "brief": "Un agent immobilier tente de dissimuler d'immenses fissures structurales à des acheteurs attentifs."
+    },
+    {
+      "text": "La promesse tenue",
+      "category": "Quotidien",
+      "brief": "Deux anciens amis se retrouvent vingt ans plus tard au même endroit comme convenu dans leur enfance."
+    },
+    {
+      "text": "Dîner de fiançailles",
+      "category": "Quotidien",
+      "brief": "Un jeune homme présente son futur époux à son père aristocrate extrêmement conservateur."
+    },
+    {
+      "text": "Erreur de cible",
+      "category": "Aventure",
+      "brief": "Un espion infiltré réalise trop tard qu'il a confondu sa cible avec un innocent touriste."
+    },
+    {
+      "text": "Le concours d'apiculture",
+      "category": "Insolite",
+      "brief": "Deux producteurs de miel s'accusent mutuellement d'avoir falsifié leurs échantillons pour la finale."
+    },
+    {
+      "text": "Contrat de mariage",
+      "category": "Quotidien",
+      "brief": "Un fiancé demande à sa future femme de signer une clause rédigée en secret par sa mère."
+    },
+    {
+      "text": "Retrouvailles en prison",
+      "category": "Huis clos",
+      "brief": "Un gardien de pénitencier découvre que le nouveau détenu transféré n'est autre que son frère."
+    },
+    {
+      "text": "La mauvaise alliance",
+      "category": "Quotidien",
+      "brief": "Un bijoutier réalise une heure avant la cérémonie qu'il a gravé le mauvais prénom sur les bagues."
+    },
+    {
+      "text": "Infiltration en secte",
+      "category": "Aventure",
+      "brief": "Deux journalistes sous couverture manquent de se faire démasquer lors d'un rituel mystique."
+    },
+    {
+      "text": "Dîner d'adieu",
+      "category": "Quotidien",
+      "brief": "Un employé organise son pot de départ mais seul son pire rival au bureau s'est déplacé."
+    },
+    {
+      "text": "Erreur de diagnostic",
+      "category": "Quotidien",
+      "brief": "Un médecin annonce une maladie grave au mauvais patient avant de se rendre compte du mélange de fiches."
     }
   ],
   "categories": [
     {
-      "text": "À la façon Molière",
-      "description": "Jouez la scène en alexandrins ou avec un langage classique très soutenu."
+      "text": "Chuchoté",
+      "description": "Les comédiens doivent jouer toute la scène uniquement en chuchotant."
     },
     {
-      "text": "Monologue intérieur",
-      "description": "Les comédiens s'arrêtent tour à tour pour révéler leurs pensées au public."
+      "text": "Questions uniquement",
+      "description": "Les personnages ne peuvent s'exprimer que par des questions."
     },
     {
-      "text": "Sans verbes",
-      "description": "Les personnages doivent s'exprimer sans employer aucun verbe."
+      "text": "Un seul mot",
+      "description": "Chaque réplique doit être composée d'un unique mot."
     },
     {
-      "text": "Chanson improvisée",
-      "description": "Les personnages doivent pousser la chansonnette dès que la tension monte."
+      "text": "Ralenti",
+      "description": "Toute la scène est jouée en mouvement et parole ralentis."
     },
     {
-      "text": "Film d'horreur",
-      "description": "Adoptez les codes, le suspense et l'angoisse d'un film d'épouvante."
+      "text": "Accéléré",
+      "description": "Les comédiens jouent et parlent à toute vitesse."
     },
     {
-      "text": "Comédie musicale",
-      "description": "Intégrez des chants et des chorégraphies spontanées durant l'improvisation."
+      "text": "Flash-back",
+      "description": "Les comédiens rejouent un souvenir marquant des personnages."
     },
     {
-      "text": "Roman noir",
-      "description": "Appliquez le ton sombre et cynique d'un polar des années cinquante."
+      "text": "Espace réduit",
+      "description": "Les comédiens jouent comme s'ils étaient coincés dans un placard."
     },
     {
-      "text": "Western",
-      "description": "Incarnez des cow-boys ou des hors-la-loi dans une ambiance de duel."
+      "text": "Dernier mot",
+      "description": "Commencer sa réplique par le dernier mot de son partenaire."
     },
     {
-      "text": "Doublage de film",
-      "description": "Un comédien parle pendant qu'un autre mime ses lèvres sur scène."
+      "text": "Syllabes comptées",
+      "description": "Chaque réplique doit contenir exactement quatre mots."
     },
     {
-      "text": "L'alphabet",
-      "description": "Chaque réplique doit commencer par la lettre suivante de l'alphabet."
+      "text": "Miroir",
+      "description": "Un personnage doit reproduire en direct les gestes de l'autre."
     },
     {
-      "text": "Changement de statut",
-      "description": "À chaque signal, le personnage dominant devient le personnage dominé."
+      "text": "Telenovela",
+      "description": "Jouer avec un dramatisme exagéré et des révélations choc."
     },
     {
-      "text": "Rimes obligatoires",
-      "description": "Chaque phrase prononcée doit rimer avec la réplique précédente."
+      "text": "Voix off",
+      "description": "Un comédien hors scène commente les faits des personnages."
     },
     {
-      "text": "Tics de langage",
-      "description": "Chaque personnage doit placer une expression spécifique dans toutes ses répliques."
+      "text": "Changement d'époque",
+      "description": "La même situation est transposée dans une autre époque."
     },
     {
-      "text": "Télé-achat",
-      "description": "Présentez la situation et ses enjeux comme s'il s'agissait de vendre un produit."
+      "text": "Proverbes obligatoires",
+      "description": "Placer un proverbe connu dans chaque prise de parole."
     },
     {
-      "text": "Théâtre de boulevard",
-      "description": "Multipliez les entrées, les sorties précipitées et le ton dramatique exagéré."
+      "text": "Bruitage direct",
+      "description": "Un comédien fait les bruits des objets de la scène."
     },
     {
-      "text": "Sans contact physique",
-      "description": "Les comédiens ne doivent jamais se toucher tout au long de la scène."
+      "text": "Synchro labiale",
+      "description": "Un comédien en coulisse parle à la place de l'acteur."
     },
     {
-      "text": "Double doublage",
-      "description": "Deux comédiens sur le côté prêtent leurs voix aux comédiens en jeu."
+      "text": "Sans adjectifs",
+      "description": "Interdiction d'utiliser le moindre adjectif dans les répliques."
     },
     {
-      "text": "Science-fiction rétro",
-      "description": "Jouez la scène avec les clichés et le ton des vieux films futuristes."
+      "text": "Écriture SMS",
+      "description": "S'exprimer en abréviations et style texto très court."
     },
     {
-      "text": "Comédie romantique",
-      "description": "Mettez en scène une rencontre amoureuse idéaliste remplie de stéréotypes."
+      "text": "Flash-forward",
+      "description": "Faire un bond brutal de dix ans dans le futur."
     },
     {
-      "text": "Tragédie grecque",
-      "description": "Adoptez un ton solennel et invoquez le destin à chaque réplique."
+      "text": "Déplacements rectilignes",
+      "description": "Les comédiens ne se déplacent qu'en lignes droites."
     },
     {
-      "text": "Opéra italien",
-      "description": "Exprimez toutes vos émotions de manière lyrique, grandiloquente et chantée."
+      "text": "Perte de mémoire",
+      "description": "Un personnage oublie d'un coup la raison de sa présence."
     },
     {
-      "text": "Cinéma muet",
-      "description": "Exagérez vos expressions faciales et gestuelles sans prononcer aucun mot."
+      "text": "Écho",
+      "description": "Répéter doucement les derniers mots prononcés par son partenaire."
     },
     {
-      "text": "Conte de fées",
-      "description": "Introduisez de la magie et la structure narrative des contes traditionnels."
+      "text": "Changer d'avis",
+      "description": "Changer totalement d'opinion à chaque nouvelle réplique."
     },
     {
-      "text": "Dessin animé",
-      "description": "Adoptez des voix caricaturales et une énergie physique débordante."
+      "text": "Point de vue",
+      "description": "Rejouer la scène exacte depuis la perspective de l'autre."
     },
     {
-      "text": "Pantomime complète",
-      "description": "Construisez toute l'histoire et manipulez les objets uniquement par le mime."
+      "text": "Comédie club",
+      "description": "S'adresser directement au public comme dans un stand-up."
     },
     {
-      "text": "Série médicale",
-      "description": "Utilisez un jargon technique exagéré pour gérer une urgence relationnelle."
+      "text": "Film d'auteur",
+      "description": "Jouer avec de longs silences lourds et un ton mélancolique."
     },
     {
-      "text": "Téléréalité",
-      "description": "Interrompez la scène par des confessions exagérées face au public."
+      "text": "Série B",
+      "description": "Surjouer le drame avec des réactions excessives et kitsch."
     },
     {
-      "text": "Documentaire animalier",
-      "description": "Décrivez les actions des personnages comme s'il s'agissait d'animaux sauvages."
+      "text": "Chuchotement confidentiel",
+      "description": "Révéler un grand secret à voix basse en permanence."
     },
     {
-      "text": "Procès judiciaire",
-      "description": "Structurez vos échanges comme une plaidoirie entre un avocat et un procureur."
+      "text": "Distance physique",
+      "description": "Garder impérativement trois mètres de distance entre les comédiens."
     },
     {
-      "text": "Langue inventée",
-      "description": "S'exprimer entièrement dans un langage imaginaire rendu compréhensible par le jeu."
+      "text": "Style Pagnol",
+      "description": "Jouer avec un accent chantant et la ferveur du Sud."
     },
     {
-      "text": "Changement de genre",
-      "description": "Basculez de style théâtral à chaque fois qu'un mot clé est prononcé."
+      "text": "L'aparté public",
+      "description": "Confier ses vraies pensées directement aux spectateurs."
     },
     {
-      "text": "Jeu télévisé",
-      "description": "Transformez le conflit en une compétition dynamique animée par un présentateur."
+      "text": "Sens interdit",
+      "description": "Faire comme si l'un des personnages était privé de la vue."
     },
     {
-      "text": "Conférence d'experts",
-      "description": "Présentez un sujet simple avec un sérieux scientifique déplacé."
+      "text": "Interview vérité",
+      "description": "Un personnage pose des questions incisives comme un journaliste."
     },
     {
-      "text": "Théâtre de rue",
-      "description": "Interpellez directement le public pour valider ou orienter vos choix scéniques."
+      "text": "Contagion d'émotion",
+      "description": "L'état émotionnel se transmet immédiatement au premier contact."
     },
     {
-      "text": "Comédie d'action",
-      "description": "Intégrez des cascades, des combats au ralenti et des cascades mimées."
+      "text": "Monosyllabique",
+      "description": "Ne répondre que par oui, non, ou des grognements."
     },
     {
-      "text": "Publicité télé",
-      "description": "Vendez un concept du quotidien de manière ultra enthousiaste et rythmée."
+      "text": "Interrogatoire",
+      "description": "Un personnage harcèle l'autre de questions sans répit."
     },
     {
-      "text": "Changement d'émotion",
-      "description": "Changez radicalement d'état d'esprit dès qu'un signal est donné."
+      "text": "Discours politique",
+      "description": "Parler uniquement en formules creuses et pompeuses."
     },
     {
-      "text": "Monologue partagé",
-      "description": "Les personnages terminent systématiquement les phrases des uns et des autres."
+      "text": "Dilemme moral",
+      "description": "Confronter le partenaire à un choix impossible."
     },
     {
-      "text": "Théâtre d'ombre",
-      "description": "Jouez uniquement avec le relief de vos silhouettes et des mouvements amples."
+      "text": "Objet lourdeau",
+      "description": "Manipuler un objet imaginaire qui pèse de plus en plus."
     },
     {
-      "text": "Style shakespearien",
-      "description": "Utilisez de grandes tirades tragiques sur le pouvoir et la trahison."
+      "text": "Rupture de ton",
+      "description": "Passer brutalement du rire aux larmes au moindre mot clé."
     },
     {
-      "text": "Surnaturel discret",
-      "description": "Faites comme si un événement étrange se produisait sans vous en étonner."
+      "text": "Voix aiguë",
+      "description": "S'exprimer uniquement avec une voix haut perchée."
     },
     {
-      "text": "Traduction simultanée",
-      "description": "Un comédien parle une langue inconnue et l'autre traduit au public."
+      "text": "Révélations en cascade",
+      "description": "Chaque réplique doit dévoiler un nouveau secret embarrassant."
     },
     {
-      "text": "Mots imposés",
-      "description": "Placez obligatoirement trois mots complexes donnés au préalable dans le texte."
+      "text": "Inversion des rôles",
+      "description": "Au signal, les comédiens échangent leurs personnages."
     },
     {
-      "text": "Comédie policière",
-      "description": "Enquêtez sur un méfait insignifiant avec un sérieux et une tension extrêmes."
+      "text": "Temps arrêté",
+      "description": "Un personnage peut figer le temps pour déplacer l'autre."
     },
     {
-      "text": "Dispute sans parole",
-      "description": "Exprimez un désaccord profond uniquement par la posture et les regards."
+      "text": "Accent étranger",
+      "description": "Jouer le personnage avec un accent étranger prononcé."
     },
     {
-      "text": "Inversion des âges",
-      "description": "Les adultes se comportent comme des enfants et inversement."
+      "text": "Huis clos",
+      "description": "Rester bloqués ensemble sans pouvoir quitter le plateau."
     },
     {
-      "text": "Répétition en boucle",
-      "description": "Rejouez la même séquence de dix secondes en accentuant chaque fois l'émotion."
+      "text": "Langage soutenu",
+      "description": "S'exprimer dans un français extrêmement châtié et précieux."
     },
     {
-      "text": "Émission culinaire",
-      "description": "Traitez une querelle personnelle comme s'il s'agissait de préparer une recette."
+      "text": "Parler jeune",
+      "description": "Utiliser le jargon et l'argot des adolescents actuels."
     },
     {
-      "text": "Théâtre engagé",
-      "description": "Faites de chaque petite décision de la scène un combat politique majeur."
+      "text": "Duo inséparable",
+      "description": "Les comédiens doivent constamment se tenir par le bras."
     },
     {
-      "text": "Langage de bois",
-      "description": "Répondez aux questions sans jamais donner d'information précise ni trancher."
+      "text": "Double intention",
+      "description": "Jouer une scène banale mais avec un sous-entendu critique."
     }
   ],
   "themes": [
@@ -1859,44 +1859,44 @@
   ],
   "objects": [
     {
-      "text": "Clef anglaise rouillée",
-      "category": "Outil"
-    },
-    {
-      "text": "Radio-réveil vintage",
-      "category": "Technologie"
-    },
-    {
-      "text": "Doudou effiloché",
+      "text": "Alliance en argent",
       "category": "Quotidien"
     },
     {
-      "text": "Perruque de clown",
+      "text": "Test de grossesse positif",
       "category": "Insolite"
     },
     {
-      "text": "Boîte à musique muette",
-      "category": "Insolite"
-    },
-    {
-      "text": "Manteau de fourrure",
-      "category": "Vêtement"
-    },
-    {
-      "text": "Perceuse sans fil",
-      "category": "Outil"
-    },
-    {
-      "text": "Clé USB sécurisée",
+      "text": "Pager des années 90",
       "category": "Technologie"
     },
     {
-      "text": "Botte de chantier orpheline",
+      "text": "Robe de mariée tachée",
       "category": "Vêtement"
     },
     {
-      "text": "Journal intime verrouillé",
+      "text": "Marteau de juge",
+      "category": "Outil"
+    },
+    {
+      "text": "Lettre de licenciement",
       "category": "Quotidien"
+    },
+    {
+      "text": "Faux passeport italien",
+      "category": "Insolite"
+    },
+    {
+      "text": "Talkie-walkie d'enfant",
+      "category": "Technologie"
+    },
+    {
+      "text": "Chapeau d'inspecteur",
+      "category": "Vêtement"
+    },
+    {
+      "text": "Boussole de marine",
+      "category": "Outil"
     }
   ]
 }
